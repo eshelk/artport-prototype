@@ -6112,7 +6112,7 @@ function afterRender(){setHdr();tblLabels();kbdPrep();setTimeout(topSync,0);if(S
 
 /* ---------- 공통 UI 헬퍼 ---------- */
 const PH=(t=0,label='IMAGE',cls='')=>`<div class="ph ${t?'t'+t:''} ${cls}" data-l="${label}">${'<svg viewBox="0 0 24 24" class="ic" style="width:40px;height:40px">'+P.img+'</svg>'}</div>`;
-const F=(label,ctl,o={})=>`<div class="f ${o.cls||''}"><label class="f-l">${label}${o.req?'<em class="req" aria-label="필수">*</em>':''}${o.opt?'<span class="opt">선택</span>':''}${o.lock?`<span class="lock">${I('lock')}${typeof o.lock==='string'?o.lock:'관리자만 변경'}</span>`:''}${o.cnt?`<span class="f-cnt">${o.cnt}</span>`:''}</label><div class="f-c">${ctl}${o.help?`<p class="help">${o.help}</p>`:''}${o.err?`<p class="err">${o.err}</p>`:''}${o.ok?`<p class="okmsg">${o.ok}</p>`:''}${o.na?`<label class="chk small mt8"><input type="checkbox"> 해당 사항 없음</label>`:''}</div></div>`;
+const F=(label,ctl,o={})=>`<div class="f ${o.cls||''}"><label class="f-l">${label}${o.req?'<em class="req" aria-label="필수">*</em>':''}${o.opt?'<span class="opt">선택</span>':''}${o.tag?`<span class="opt">${o.tag}</span>`:''}${o.lock?`<span class="lock">${I('lock')}${typeof o.lock==='string'?o.lock:'관리자만 변경'}</span>`:''}${o.cnt?`<span class="f-cnt">${o.cnt}</span>`:''}</label><div class="f-c">${ctl}${o.help?`<p class="help">${o.help}</p>`:''}${o.err?`<p class="err">${o.err}</p>`:''}${o.ok?`<p class="okmsg">${o.ok}</p>`:''}${o.na?`<label class="chk small mt8"><input type="checkbox"> 해당 사항 없음</label>`:''}</div></div>`;
 const inp=(ph='',v='',t='text',x='')=>`<input class="inp" type="${t}" placeholder="${esc(ph)}" value="${esc(v)}" ${x}>`;
 const sel=(opts,v='',x='')=>`<select class="inp" ${x}>${L(opts,o=>`<option ${o===v?'selected':''}>${o}</option>`)}</select>`;
 const sizeInp=(w='',h='')=>`<div class="inline size-in">${inp('가로',w,'text','inputmode="decimal" aria-label="작품 규격 가로 (cm)" oninput="numOnly(this)"')}<span class="size-x" aria-hidden="true">×</span>${inp('세로',h,'text','inputmode="decimal" aria-label="작품 규격 세로 (cm)" oninput="numOnly(this)"')}<span class="size-u">cm</span></div>`;
@@ -6265,19 +6265,20 @@ PAGES['A1-03']=()=>regShell(1,'포트폴리오 등록 절차',`
  ${fgInfo('안내',`<ul>${L(['회원가입 때 입력한 기본정보를 자동으로 불러옵니다.','등록한 포트폴리오는 승인 후 홈페이지의 공개 예술인 프로필로 쓰입니다.','작성한 내용은 5분마다 자동으로 저장됩니다. [임시저장]을 눌러 바로 저장할 수도 있고, 다음에 접속해 이어서 작성할 수 있습니다.'],t=>`<li>${t}</li>`)}</ul>`)}
  <p class="small muted mt16">예술인 정보 · 콘텐츠 공개 동의와 예술인 등록 관련 개인정보 추가 수집 · 이용 동의는 회원가입 때 받았습니다. <a class="link" href="#/C-09?t=3&bg=A1-03">동의 내용 보기</a></p>${''}
  <div class="start-cta"><a class="btn btn-line reg-cta-btn" href="#/M-20">${I('folder')} 불러오기</a><a class="btn btn-pri reg-cta-btn" href="#/${stepId(2)}">시작하기 ${I('r')}</a></div>`,{noBar:1});
-const disBox=k=>F(k+' 여부',`<div class="row">${rad('d','예',false,'onchange="disToggle(true)"')}${rad('d','아니오',true,'onchange="disToggle(false)"')}</div><div id="disc" class="box-p mt8" hidden style="padding:16px 20px"><b class="small">${k} 여부 공개 <em class="req" aria-label="필수">*</em></b><p class="help" style="margin-top:4px">공개하면 포트폴리오와 예술인 찾기에 ‘${k}’로 표시됩니다. 공개하지 않으면 재단 및 관리자만 확인할 수 있습니다.</p><div class="row mt8 wrapf" role="radiogroup">${rad('dc','공개합니다',false,'onchange="disCheck()"')}${rad('dc','공개하지 않습니다',false,'onchange="disCheck()"')}</div><div id="dmsg" class="mt8" hidden>${callout(`<b>공개 여부를 선택해 주세요.</b> ${k} 여부가 “예”이면 반드시 선택해야 다음 단계로 넘어갈 수 있습니다.`,'bad')}</div></div>`,{req:1});
+const disBox=k=>S.disAns==='비장애'?'':F(k+' 여부',inp('','장애','text',`readonly aria-label="${k} 여부"`),{lock:'비공개'})+F(k+' 여부 공개',`<div id="disc"><p class="help" style="margin:0 0 8px">공개하면 포트폴리오와 예술인 찾기에 ‘${k}’${k.endsWith('인')?'으로':'로'} 표시됩니다. 공개하지 않으면 재단 및 관리자만 확인할 수 있습니다.</p><div class="row wrapf" role="radiogroup" aria-label="${k} 여부 공개">${rad('dc','공개합니다',false,'onchange="disCheck()"')}${rad('dc','공개하지 않습니다',false,'onchange="disCheck()"')}</div><div id="dmsg" class="mt8" hidden>${callout('<b>공개 여부를 선택해 주세요.</b> 선택해야 다음 단계로 넘어갈 수 있습니다.','bad')}</div></div>`,{req:1});
+const disAnsLnk=()=>S.disAns==='비장애'?'<a class="link" onclick="S.disAns=\'장애\';render()">내 정보 관리 응답이 「장애」인 회원 예시</a>':'<a class="link" onclick="S.disAns=\'비장애\';render()">내 정보 관리 응답이 「비장애」 · 「선택」인 회원 예시</a>';
 const addrF=(l,v,d)=>F(l,`<div class="inline">${inp('',v[0],'text','style="max-width:119px" readonly')}<button class="btn btn-line btn-sm" type="button" onclick="toast('우편번호 검색 창이 열립니다 — 주소를 고르면 읍면동이 자동으로 판별됩니다')">우편번호 검색</button></div><div class="mt8">${inp('',v[1],'text','readonly')}</div>`,{req:1,help:`회원가입 주소를 불러왔습니다. 바꾸려면 [우편번호 검색]을 누르세요. 포트폴리오에는 <b>${d}</b>까지만 표시됩니다.`});
 PAGES['A1-04']=()=>regShell(2,'기본정보 — 개인',`<div class="callout">회원가입 때 입력한 정보를 불러왔습니다. 이름을 바꾸려면 마이페이지 문의 관리에서 요청해 주세요.</div>
  <div class="formcard mt16"><h3>기본정보</h3>
- ${F('이름',inp('','한바다','text','readonly'),{req:1,lock:1})}${F('예명 및 활동명',inp('활동명이 있다면 입력','바다'),{opt:1,help:'예술인 검색과 포트폴리오 공개 화면에 쓰입니다.'})}
- ${F('성별',`<div class="row">${rad('g','남',true)}${rad('g','여')}</div>`,{req:1})}
+ ${F('이름',inp('','한바다','text','readonly'),{req:1,lock:1})}${F('예명 및 활동명',inp('활동명이 있다면 입력','바다'),{opt:1,tag:'승인 후 공개',help:'예술인 검색과 포트폴리오 공개 화면에 쓰입니다.'})}
+ ${F('성별',`<div class="row">${rad('g','남',true)}${rad('g','여')}</div>`,{req:1,lock:'비공개',help:'가입 때 선택한 성별을 불러왔습니다. 공개되지 않는 항목입니다.'})}
  ${addrF('주소',['54012','전북특별자치도 군산시 월명로 00'],'월명동')}
  ${agD()?disBox('장애예술인'):''}${''}${''}</div>`,{guard:'disGuard'});
 PAGES['A1-05']=()=>regShell(2,'기본정보 — 단체',`<div class="callout">회원가입 때 입력한 정보를 불러왔습니다. 단체명은 관리자만 바꿀 수 있으니 마이페이지 문의 관리에서 요청해 주세요.</div>
  <div class="formcard mt16"><h3>단체 기본정보</h3>
- ${F('단체명',inp('','극단 물결','text','readonly'),{req:1,lock:1})}${F('단체대표자명',inp('','김물결','text','readonly'),{req:1})}${F('설립일',`<input class="inp" type="date" value="2011-03-15" aria-label="설립일" style="max-width:240px">`,{req:1,help:'가입 때 입력한 개업일자를 불러왔습니다. 실제 단체 설립일과 다르면 바꿔 주세요.<br>포트폴리오 상세에는 <span class="nw">연·월</span>만 공개됩니다.'})}${F('예명 및 활동명',inp('단체 활동명이 있다면 입력'),{opt:1,help:'예술인 검색과 포트폴리오 공개 화면에 쓰입니다.'})}
+ ${F('단체명',inp('','극단 물결','text','readonly'),{req:1,lock:1})}${F('단체대표자명',inp('','김물결','text','readonly'),{req:1})}${F('설립일',`<input class="inp" type="date" value="2011-03-15" aria-label="설립일" style="max-width:240px">`,{req:1,help:'가입 때 입력한 개업일자를 불러왔습니다. 실제 단체 설립일과 다르면 바꿔 주세요.<br>포트폴리오 상세에는 <span class="nw">연·월</span>만 공개됩니다.'})}${F('예명 및 활동명',inp('단체 활동명이 있다면 입력'),{opt:1,tag:'승인 후 공개',help:'예술인 검색과 포트폴리오 공개 화면에 쓰입니다.'})}
  ${addrF('단체 주소',['54031','전북특별자치도 군산시 구영길 00'],'월명동')}
- ${agD()?disBox('장애예술단체'):''}</div>${''}${''}`,{guard:'disGuard'});
+ ${agD()?disBox('장애예술단체'):''}</div>${''}${''}${''}`,{guard:'disGuard'});
 PAGES['A1-06']=()=>regShell(2,'기본정보 — 기관',`<div class="callout">회원가입 때 입력한 정보를 불러왔습니다. 기관명은 관리자만 바꿀 수 있으니 마이페이지 문의 관리에서 요청해 주세요.</div>
  <div class="formcard mt16"><h3>기관 기본정보</h3>
  ${F('기관명',inp('','바닷길예술교육센터','text','readonly'),{req:1,lock:1})}${F('기관장명',inp('','박바닷길','text','readonly'),{req:1})}
