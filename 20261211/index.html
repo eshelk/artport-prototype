@@ -6079,6 +6079,240 @@ html:not([data-hc="1"]) .card .badge.b-sec{border:1px solid rgba(10,102,47,.3);c
 .b10-sel{padding:12px 14px;border-radius:var(--r);background:var(--info-weak);color:var(--info)}
 .b10-sel b{font-weight:800}
 .pt-hnote{color:#8F9AB0;font-size:11px;margin-top:6px}.pt-hnote kbd{font:inherit;font-weight:700;color:#fff;background:rgba(255,255,255,.14);border-radius:4px;padding:0 5px}
+</style>
+<style id="fig-recheck">
+/* Figma 재대조 — 화면 범위 34개 */
+/* B-04 제출 내용 표: 보완 칸이 없는 3칸 표(신규 · 심사 대기) */
+html[data-page="B-04"] .rv-items .tbl:not(:has(th:nth-child(4))) th:nth-child(1){width:160px}
+html[data-page="B-04"] .rv-items .tbl:not(:has(th:nth-child(4))) th:nth-child(2){width:auto}
+html[data-page="B-04"] .rv-items .tbl:not(:has(th:nth-child(4))) th:nth-child(3){width:88px}
+/* A1-01 PC: 5단계 가운데 정렬 */
+@media screen and (min-width:1101px){
+ html[data-page="A1-01"] .flow5{margin-top:40px!important;gap:0}
+ html[data-page="A1-01"] .flow5::before{left:94px;right:94px;top:17px}
+ html[data-page="A1-01"] .flow5 li{padding:0;text-align:center}
+ html[data-page="A1-01"] .flow5 .f5-n{margin:0 auto}
+ html[data-page="A1-01"] .flow5 b{margin-top:16px;line-height:25px}
+ html[data-page="A1-01"] .flow5 p{margin:6px auto 0;max-width:150px;font-size:13px}
+ html[data-page="A1-01"] .flow5+h3{margin-top:56px!important}
+}
+/* B-04 수정: 테두리 없는 글자 버튼(관리자 표 공통 버튼 모양이 덮어쓰지 않게) */
+html[data-page="B-04"] .adm .rv-items td .btn.rv-edit{border:0;background:none;padding:0;min-height:0;height:auto;gap:4px;right:24px;top:15px;font-size:14px;line-height:20px;color:#595656}
+html[data-page="B-04"] .adm .rv-items.is-pre td .btn.rv-edit{color:rgba(89,86,86,.4)}
+html[data-page="B-04"] .adm .rv-items td .btn.rv-edit .ic{width:15px;height:15px}
+/* B-08 공지 목록 · 글쓰기 권한 표 칸 폭(Figma) */
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) th:nth-child(1){width:62px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) th:nth-child(2){width:296px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) th:nth-child(3){width:140px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) th:nth-child(4){width:92px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) th:nth-child(5){width:58px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) th:nth-child(6){width:58px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) th:nth-child(7){width:105px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) th:nth-child(8){width:50px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) th:nth-child(9){width:auto!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) :is(th,td){padding-left:12px!important;padding-right:4px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) :is(th,td):first-child{padding-left:7px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) :is(th,td):last-child{padding-left:0!important;padding-right:0!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) td:nth-child(3),html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) td:nth-child(7){white-space:normal;word-break:keep-all}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) td:last-child .row{gap:5px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(9)) td:last-child .btn{height:30px;min-height:30px;padding:0 15px}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(5):last-child) th:nth-child(1){width:222px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(5):last-child) th:nth-child(2){width:97px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(5):last-child) th:nth-child(3){width:145px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(5):last-child) th:nth-child(4){width:125px!important}
+html[data-page="B-08"] .tbl:has(thead th:nth-child(5):last-child) th:nth-child(5){width:auto!important}
+/* B-10 처리 이력: 안쪽 스크롤 없이 그 쪽 줄을 모두 보임(줄이 반쯤 잘리지 않게) */
+html[data-page="B-10"] .b2-scroll.alog-sc{max-height:none;min-height:0;overflow:visible}
+html[data-page="B-10"] .b2-scroll.alog-sc thead th{position:static}
+/* B-10 회원 목록 줄 높이 55(Figma) */
+html[data-page="B-10"] .tbl:has(.b10-pf) td{padding-top:7px;padding-bottom:7px;height:55px;line-height:20px}
+html[data-page="B-10"] .tbl:has(.b10-pf) .b10-pf{line-height:20px}
+/* A2-01 PC 달력: 일정 칸(왼쪽 색 막대 · 왼쪽 정렬 · 24px) · 일정 있는 날짜 링크 · 이달의 주요 일정 고정 높이 */
+@media screen and (min-width:1101px){
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .ev{height:24px!important;margin:4px 0 0!important;padding:3px 6px!important;border:0!important;border-left:3px solid!important;border-radius:4px!important;font-size:13px!important;font-weight:500;line-height:18px!important;text-align:left!important;color:#26292B}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .dn+.ev{margin-top:5px!important}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .ev::before{display:none!important}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.lit{background:var(--c-lit-w)!important;border-color:var(--c-lit)!important}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.exhi{background:var(--c-exhi-w)!important;border-color:var(--c-exhi)!important}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.perf{background:var(--c-perf-w)!important;border-color:var(--c-perf)!important}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.multi{background:var(--c-multi-w)!important;border-color:var(--c-multi)!important}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.edu{background:var(--c-edu-w)!important;border-color:var(--c-edu)!important}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.etc{background:var(--c-etc-w)!important;border-color:var(--c-etc)!important}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.org{background:var(--c-org-w)!important;border-color:var(--c-org)!important}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d:not(.today):has(.ev) .dn{color:#1C6BA6;text-decoration:underline;text-underline-offset:2px}
+ html[data-page="A2-01"] .cal-side .cal-side-l{max-height:734px}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d{min-height:120px!important;height:120px}
+ html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .more{display:block;margin-top:4px;font-size:13px;line-height:21px}
+}
+/* A3-08 · A3-09 PC 소개 문단 줄간격 1.6(Figma) */
+@media screen and (min-width:1101px){html:is([data-page="A3-08"],[data-page="A3-09"]) .pf-txt{line-height:1.6}}
+/* A4-02 본문: 번호 목록 들여쓰기 없음 · 예시 이미지 색 · 캡션 14px · 예시 표 760(137/410/213) */
+@media screen and (min-width:1101px){
+ html[data-page="A4-02"] ol.a402-ol{padding-left:0!important;list-style-position:inside;margin-top:16px!important}
+ html[data-page="A4-02"] figure.a402-fig{margin-top:28px!important}
+ html[data-page="A4-02"] table.a402-t{width:760px!important;max-width:100%!important;margin-top:28px!important}
+ html[data-page="A4-02"] table.a402-t th:nth-child(1){width:137px} html[data-page="A4-02"] table.a402-t th:nth-child(2){width:410px} html[data-page="A4-02"] table.a402-t th:nth-child(3){width:213px}
+ html[data-page="A4-02"] table.a402-t :is(th,td){padding-left:14px!important;padding-right:14px!important}
+}
+html[data-page="A4-02"] figure.a402-fig .ph{background:linear-gradient(135deg,#DBEBF7 0%,#EDF5E5 100%)!important}
+html[data-page="A4-02"] figure.a402-fig figcaption{font-size:14px!important;line-height:17px!important;margin-top:8px!important}
+/* 관리자 로그인 상태의 공개 화면 머리글(PC, Figma A4-01 · A4-03): 글자 크기 버튼은 비로그인과 같은 50×32 · 14px, 주 메뉴는 로고 바로 뒤(간격 24)부터 · 좌우 16 */
+@media print, (min-width:1101px){
+ .util-li.util-adm .util-in{gap:8px}
+ .util-li.util-adm button{height:32px;min-height:32px;padding:0 12px;font-size:14px}
+ .util-li.util-adm .sep{height:14px;margin:0 8px}
+ .hd.hd-adm .gnb{justify-content:flex-start}
+ .hd.hd-adm .gnb-item>a{padding:0 16px}
+}
+/* A4-03 본문 미리보기(Figma): 16px · 줄간격 1.6 · 문단 사이 한 줄 · 제목 22px · 목록은 들여쓰기 없이 「•」 */
+html[data-page="A4-03"] .a403-pv{font-size:16px;line-height:1.6;padding-top:38px}
+html[data-page="A4-03"] .a403-pv p,html[data-page="A4-03"] .a403-pv ul,html[data-page="A4-03"] .a403-pv ol,html[data-page="A4-03"] .a403-pv blockquote{margin:0 0 1.6em}
+html[data-page="A4-03"] .a403-pv :is(h2,h3,h4){margin:0 0 .73em;font-size:22px;line-height:1.6;font-weight:700}
+html[data-page="A4-03"] .a403-pv ul{list-style:none;padding-left:0}
+html[data-page="A4-03"] .a403-pv ul>li::before{content:"• "}
+/* B-12 공통 꼬리말: 입력 칸 64 · 16px/26 · 저장 버튼 위 12 · 도움말 위 8(Figma) */
+html[data-page="B-12"] textarea#mt-foot{height:64px;min-height:64px;font-size:16px;line-height:26px;padding:19px 18px;resize:vertical;display:block}
+html[data-page="B-12"] textarea#mt-foot+.row{margin-top:12px!important}
+html[data-page="B-12"] textarea#mt-foot~.help{margin-top:8px}
+/* B-09 표 칸 폭(Figma): 연도 표 169/105/234/109/166/나머지 · 선정 표 104/225/171/160(입력 칸)/나머지(버튼을 입력 칸 바로 옆에) */
+html[data-page="B-09"] .yb-t th:nth-child(1){width:169px!important}
+html[data-page="B-09"] .yb-t th:nth-child(2){width:105px!important}
+html[data-page="B-09"] .yb-t th:nth-child(3){width:234px!important}
+html[data-page="B-09"] .yb-t th:nth-child(4){width:109px!important}
+html[data-page="B-09"] .yb-t th:nth-child(5){width:166px!important}
+html[data-page="B-09"] .yb-t th:nth-child(6){width:auto!important}
+html[data-page="B-09"] .panel + .panel .tbl th:nth-child(1){width:104px!important}
+html[data-page="B-09"] .panel + .panel .tbl th:nth-child(2){width:225px!important}
+html[data-page="B-09"] .panel + .panel .tbl th:nth-child(3){width:171px!important}
+html[data-page="B-09"] .panel + .panel .tbl th:nth-child(4){width:160px!important}
+html[data-page="B-09"] .panel + .panel .tbl th:nth-child(5){width:auto!important}
+html[data-page="B-09"] .panel + .panel .tbl td:nth-child(4){padding-right:12px!important}
+html[data-page="B-09"] .panel + .panel .tbl td:nth-child(5){padding-left:0!important}
+html[data-page="B-09"] .panel + .panel .tbl .wy-inp{width:132px}
+html:is([data-page="B-09"],[data-page="B-07"]) .panel>p.tiny.muted{line-height:20px}
+/* B-07 관리자 일정 등록 폼(Figma): 설명 13/21 · 라벨 20 · 라벨-칸 8 · 도움말 13/21(위 6) · 체크박스 18 · 14px · 날짜 달력 아이콘 오른쪽 */
+html[data-page="B-07"] p.b07-fd{font-size:13px!important;line-height:21px!important;margin:-10px 0 20px!important}
+html[data-page="B-07"] .b07-form .f-l{line-height:20px;min-height:20px;height:auto}
+html[data-page="B-07"] .b07-form .f.stack>.f-c{margin-top:0}
+html[data-page="B-07"] .b07-form :is(input.inp,select.inp){height:35px;min-height:35px}
+html[data-page="B-07"] .b07-form .b07-dt input.inp{height:36px;min-height:36px;padding-left:14px!important;padding-right:36px;background-image:none!important}
+html[data-page="B-07"] .b07-form .b07-dt .ic{left:auto;right:12px}
+html[data-page="B-07"] .b07-form p.help{font-size:13px;line-height:21px;margin-top:6px!important}
+html[data-page="B-07"] .b07-form label.chk:has(input[type=checkbox]){font-size:14px;line-height:20px;min-height:20px;height:auto;gap:8px}
+html[data-page="B-07"] .b07-form label.chk input[type=checkbox]{width:18px;height:18px;margin:0}
+html[data-page="B-07"] .b07-form .row:has(>label.chk>input[type=checkbox]){column-gap:24px;min-height:20px;height:auto}
+html[data-page="B-07"] .b07-form p.b07-lh{font-size:13px;line-height:21px;width:720px;max-width:none;margin:-2px 0 0!important}
+html[data-page="B-07"] .b07-form p.b07-sl{font-size:14px;line-height:20px;margin:12px 0 6px!important}
+html[data-page="B-07"] .b07-form p.b07-sl~p.b07-sl{margin-top:14px!important}
+html[data-page="B-07"] .b07-form .mt8:has(label.chk){margin-top:12px!important}
+html[data-page="B-07"] .b07-form .b07-btns{margin-top:22px!important}
+html[data-page="B-07"] .b07-form .f-l:has(.opt){height:20px;min-height:20px;align-items:center}
+html[data-page="B-07"] .b07-form .f-l .opt{height:19px;line-height:17px;font-size:12px;padding:0 7px}
+html[data-page="B-07"] .b07-form label.chk:has(input[type=radio]){min-height:26px;height:26px}
+html[data-page="B-07"] .b07-form .f-c>label.chk{min-height:20px;height:20px}
+html[data-page="B-07"] .b07-form .f-c:has(>label.chk){min-height:0;height:auto}
+/* A2-01 · A2-02 태블릿 · 모바일 달력(Figma): 일정 칸 왼쪽 색 막대 · 왼쪽 정렬 · 일정 있는 날짜 파란 밑줄 */
+@media screen and (max-width:1100px){
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d:not(.today):has(.ev) .dn{color:#1C6BA6;text-decoration:underline;text-underline-offset:2px}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .ev{border:0!important;border-left:3px solid!important;border-radius:4px!important;text-align:left!important;font-weight:500}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .ev::before{display:none!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.lit{border-color:var(--c-lit)!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.exhi{border-color:var(--c-exhi)!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.perf{border-color:var(--c-perf)!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.multi{border-color:var(--c-multi)!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.edu{border-color:var(--c-edu)!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.etc{border-color:var(--c-etc)!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .ev.org{border-color:var(--c-org)!important}
+}
+@media screen and (min-width:768px) and (max-width:1100px){
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .ev{height:24px!important;padding:3px 6px!important;margin:4px 0 0!important;font-size:13px!important;line-height:18px!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .dn{line-height:20px;height:20px;margin:0 4px 0 0!important;vertical-align:top}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .dn+.ev{margin-top:4px!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d{min-height:116px!important;height:116px!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .more{display:block;line-height:20px!important;height:20px!important;min-height:0!important;margin-top:4px;padding:0!important}
+}
+@media screen and (max-width:767px){
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .ev{height:17px!important;padding:2px 3px 2px 4px!important;margin:2px 0 0!important;font-size:10px!important;line-height:13px!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .dn+.ev{margin-top:2px!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d{padding-top:6px!important;padding-bottom:2px!important;min-height:78px!important}
+html:is([data-page="A2-01"],[data-page="A2-02"]) .cal-g .d .more{margin-top:1px!important;font-size:10px!important;font-weight:700;line-height:14px!important}
+}
+/* A2-02 모바일 팝업 제목(Figma): 18px 한 줄 · 위 여백 24 · 좌우 16 */
+@media screen and (max-width:767px){
+html[data-page="A2-02"] .modal:has(.a22-close) .modal-h{padding:24px 24px 0 16px}
+html[data-page="A2-02"] .modal:has(.a22-close) .modal-h h2{font-size:18px;line-height:29px}
+html[data-page="A2-02"] .modal:has(.a22-close) .a22-n{display:inline;margin:0 0 0 6px}
+}
+/* A3-06 · A5-01 태블릿 카드(Figma): 하트 30 · 지원사업 선정 배지 22 높이 12px */
+@media screen and (min-width:768px) and (max-width:1100px){
+html:is([data-page="A3-06"],[data-page="A5-01"]) .card .heart{width:30px;height:30px;top:9px;right:10px}
+html:is([data-page="A3-06"],[data-page="A5-01"]) .card .heart .ic{width:16px;height:16px}
+html:is([data-page="A3-06"],[data-page="A5-01"]) .card .sup-seal.inl{height:22px;padding:0 7px 0 5px;gap:5px;font-size:12px}
+html:is([data-page="A3-06"],[data-page="A5-01"]) .card .sup-seal.inl svg{width:15px;height:15px}
+}
+:is(html[data-page="A3-08"],html[data-page="A3-09"]) .wd-artist .ph .ic{width:22px!important;height:22px!important}
+/* A4-01 관리자 보기(조회수 칸 있음) 태블릿 · 모바일: 조회수 칸을 좁혀 제목 자리 확보 */
+@media screen and (min-width:768px) and (max-width:1100px){
+html[data-page="A4-01"] #app table:has(thead th:nth-child(5)) th:nth-child(2){width:auto!important}
+html[data-page="A4-01"] #app table:has(thead th:nth-child(5)) th:nth-child(5){width:64px!important}
+}
+@media screen and (max-width:767px){
+html[data-page="A4-01"] #app table:has(thead th:nth-child(5)) th:nth-child(2){width:auto!important}
+html[data-page="A4-01"] #app table:has(thead th:nth-child(5)) th:nth-child(4){width:84px!important}
+html[data-page="A4-01"] #app table:has(thead th:nth-child(5)) th:nth-child(5){width:48px!important}
+}
+/* A4-02 태블릿 · 모바일 본문(Figma): 예시 이미지 16:9 · 캡션 13px · 표 14px/21 · 칸 높이 41 */
+@media screen and (max-width:1100px){
+html[data-page="A4-02"] figure.a402-fig .ph{aspect-ratio:16/9!important;height:auto!important}
+html[data-page="A4-02"] figure.a402-fig figcaption{font-size:13px;line-height:16px;margin-top:8px}
+html[data-page="A4-02"] table.a402-t{margin-top:20px!important}
+html[data-page="A4-02"] table.a402-t :is(th,td){font-size:14px!important;line-height:21px!important;padding:10px!important;vertical-align:top}
+}
+@media screen and (min-width:768px) and (max-width:1100px){
+html[data-page="A4-02"] ol.a402-ol{padding-left:0!important;list-style-position:inside}
+html[data-page="A4-02"] table.a402-t th:nth-child(1){width:122px!important}
+html[data-page="A4-02"] table.a402-t th:nth-child(2){width:auto!important}
+html[data-page="A4-02"] table.a402-t th:nth-child(3){width:191px!important}
+}
+@media screen and (max-width:767px){
+html[data-page="A4-02"] ol.a402-ol{padding-left:18px!important}
+html[data-page="A4-02"] table.a402-t th:nth-child(1){width:58px!important}
+html[data-page="A4-02"] table.a402-t th:nth-child(2){width:auto!important}
+html[data-page="A4-02"] table.a402-t th:nth-child(3){width:89px!important}
+}
+/* A4-03 예술캘린더 연동 칸: 태블릿 · 모바일에서 날짜 · 시간 칸이 화면 밖으로 넘치지 않게 */
+@media screen and (min-width:768px) and (max-width:1100px){
+html[data-page="A4-03"] .a403-cal .a403-cr2{grid-template-columns:72px minmax(0,1fr)}
+html[data-page="A4-03"] .a403-cal .a403-cr2>.a403-ctl{margin-left:0}
+html[data-page="A4-03"] .a403-cal input[type=date]{width:150px;min-width:0}
+html[data-page="A4-03"] .a403-cal input:not([type=date]):not(#a403-cn):not(#a403-cp){width:96px;min-width:0}
+}
+@media screen and (max-width:767px){
+html[data-page="A4-03"] .a403-cal input[type=date],html[data-page="A4-03"] .a403-cal input:not([type=date]):not(#a403-cn):not(#a403-cp){flex:1 1 0;width:auto;min-width:0}
+}
+/* A4-03 예술캘린더 연동 태블릿 · 모바일(Figma): 라벨 위 · 한 줄씩 · 순서 일정명 → 분야 → 일정 기간 → 장소 → 시간 */
+@media screen and (max-width:1100px){
+html[data-page="A4-03"] .a403-cal{display:flex;flex-direction:column;gap:12px}
+html[data-page="A4-03"] .a403-cal .a403-cr{grid-template-columns:minmax(0,1fr);gap:6px}
+html[data-page="A4-03"] .a403-cal .a403-cr .inp{max-width:100%}
+html[data-page="A4-03"] .a403-cal .a403-cr2{display:contents}
+html[data-page="A4-03"] .a403-cal>.a403-cr:nth-child(1){order:1}
+html[data-page="A4-03"] .a403-cal>.a403-cr:nth-child(2){order:2}
+html[data-page="A4-03"] .a403-cal .a403-cr2>span:first-child{order:3;margin-bottom:-6px}
+html[data-page="A4-03"] .a403-cal .a403-cr2>.a403-cdt:not(.a403-ctm){order:4}
+html[data-page="A4-03"] .a403-cal>.a403-cr:last-child{order:5}
+html[data-page="A4-03"] .a403-cal .a403-cr2>.a403-ctl{order:6;margin:0 0 -6px}
+html[data-page="A4-03"] .a403-cal .a403-cr2>.a403-ctm{order:7}
+html[data-page="A4-03"] .a403-cal .a403-cr2>*{font-weight:inherit}
+html[data-page="A4-03"] .a403-cal .a403-cr2>span{font-weight:700;color:#26292B;font-size:14px}
+html[data-page="A4-03"] .a403-cal .a403-cdt input{flex:1 1 0;width:auto!important;min-width:0!important}
+}
+/* A3-06 · A5-01 태블릿 · 모바일 카드 줄 간격 32(Figma) */
+@media screen and (max-width:1100px){html:is([data-page="A3-06"],[data-page="A5-01"]) #app .grid4{row-gap:32px!important}}
+/* A2-01 카드 상태 배지(Figma): 진행중 초록 · 종료 회색 · 예정 노랑 */
+.badge.ev-st{background:#EEF9F3;color:#0A662F;border:0}
+.badge.ev-st-end{background:#F1F2F3;color:#4D5256}
+.badge.ev-st-pre{background:#FEF8EB;color:#936306}
 .pt-date{font-size:12px;color:#C9D2E3;padding:8px 10px;margin:-4px 0 10px;border-radius:8px;background:rgba(255,255,255,.08)}.pt-date b{color:#fff}.pt-date a{color:#9FD3FF;text-decoration:underline}.pt-ver{margin-left:6px;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.14);font-size:11px;white-space:nowrap}
 </style>
 </head>
@@ -6180,9 +6414,9 @@ const W=id=>WORKS.find(w=>w.id===id)||WORKS[0];
 const ADMIN_EVENTS=[
  {title:'2027 문화예술진흥 지원사업 설명회',start:'2026-10-15',end:'2026-10-15',cat:'기타',link:'공지사항',place:'재단 3층 회의실',own:'재단',ntc:'2027 군산시 문화예술진흥 지원사업 공모 사전 안내'},
  {title:'시민 예술주간 개막식',start:'2026-10-24',end:'2026-10-24',cat:'공연',link:'외부 페이지',place:'시민문화회관',own:'재단 외 기관',url:'https://www.example.org/art-week'},
- {title:'예술인등록 상담 데이',start:'2026-10-21',end:'2026-10-21',cat:'',link:'공지사항',place:'재단 3층',own:'재단',ntc:'예술인등록신청 방법 및 증빙자료 안내'},
+ {title:'예술인등록 상담 데이',start:'2026-10-21',end:'2026-10-21',cat:'',link:'공지사항',place:'재단 3층',own:'재단',ntc:'예술인등록 신청 방법 및 증빙자료 안내'},
  {title:'근대역사 야행 연계 공연',start:'2026-10-09',end:'2026-10-10',cat:'공연',link:'외부 페이지',place:'원도심 일대',own:'재단 외 기관',url:'https://www.example.org/night-walk'},
- {title:'2026 예술인 역량강화 워크숍',start:'2026-10-28',end:'2026-10-29',cat:'문화예술교육',link:'공지사항',place:'재단 3층 교육실',own:'재단',ntc:'예술인등록신청 방법 및 증빙자료 안내'},
+ {title:'2026 예술인 역량강화 워크숍',start:'2026-10-28',end:'2026-10-29',cat:'문화예술교육',link:'공지사항',place:'재단 3층 교육실',own:'재단',ntc:'예술인등록 신청 방법 및 증빙자료 안내'},
  {title:'군산 문화예술 네트워킹 데이',start:'2026-10-17',end:'2026-10-17',cat:'기타',link:'공지사항',place:'군산예술의전당 전시실',own:'재단',ntc:'아트포트군산 홈페이지 오픈 안내'},
 ];
 
@@ -6190,7 +6424,7 @@ const ORG_BY='(재)군산문화관광재단';
 const NOTICES=[
  {n:'공지',title:'아트포트군산 홈페이지 오픈 안내',by:ORG_BY,d:'2026-10-01',v:1284,pin:true,pinFrom:'2026-10-01',pinTo:'2027-03-31',file:true},
  {n:'공지',title:'2027 군산시 문화예술진흥 지원사업 공모 사전 안내',by:ORG_BY,d:'2026-09-28',v:932,pin:true,pinFrom:'2026-09-28',pinTo:'2026-10-05',file:true},
- {n:12,title:'예술인등록신청 방법 및 증빙자료 안내',by:ORG_BY,d:'2026-10-06',v:411,file:true},
+ {n:12,title:'예술인등록 신청 방법 및 증빙자료 안내',by:ORG_BY,d:'2026-10-06',v:411,file:true},
  {n:11,title:'[교육] 2026 하반기 생활문화 예술교육 참여자 모집',by:'바닷길예술교육센터',d:'2026-10-04',v:205},
  {n:10,title:'10월 예술캘린더 주요 일정 안내',by:ORG_BY,d:'2026-10-02',v:388},
  {n:9,title:'[모집] 골목 아트마켓 참여 예술가 모집',by:'항구마을 문화예술협동조합',d:'2026-09-29',v:176,file:true,xf:'2026-09-29',xt:'2026-10-31'},
@@ -6323,8 +6557,8 @@ const GNB=[{n:'예술인등록',to:'A1-01',g:'A1',sub:[['예술인등록 사업�
 function header(){
   const base=(SC(CUR).modal?SC(CUR).bg:CUR);const logged=isMember()||isAdmin();
   return `${S.maint?`<div class="maint-band" role="status"><span class="mb-pc">[시스템 점검 예정] 2026. 10. 12.(월) 02:00 ~ 04:00 정기 점검이 예정되어 있습니다. 점검 시간에는 서비스 이용이 제한됩니다.</span><span class="mb-rs" style="display:none">[시스템 점검 예정]<br class="mb-m"> 2026. 10. 12.(월) 02:00 ~ 04:00<br> 정기 점검이 예정되어 있습니다.<br class="mb-m"> 점검 시간에는 서비스 이용이 제한됩니다.</span></div>`:''}
-  <div class="util${logged?' util-li':''}"><div class="wrap util-in" role="toolbar" aria-label="접근성 설정"><span class="lbl">글자 크기</span>${L(['보통','크게','아주 크게'],(t,i)=>`<button class="${S.fs==i?'on':''}" onclick="S.fs=${i};store.set('fs',${i});applyA11y();render()" aria-pressed="${S.fs==i}">${t}</button>`)}<span class="sep"></span><button class="${S.hc?'on':''}" onclick="S.hc=S.hc?0:1;store.set('hc',S.hc);applyA11y();render()" aria-pressed="${!!S.hc}">고대비</button></div></div>
-  <header class="hd"><div class="wrap hd-in">
+  <div class="util${logged?' util-li':''}${isAdmin()?' util-adm':''}"><div class="wrap util-in" role="toolbar" aria-label="접근성 설정"><span class="lbl">글자 크기</span>${L(['보통','크게','아주 크게'],(t,i)=>`<button class="${S.fs==i?'on':''}" onclick="S.fs=${i};store.set('fs',${i});applyA11y();render()" aria-pressed="${S.fs==i}">${t}</button>`)}<span class="sep"></span><button class="${S.hc?'on':''}" onclick="S.hc=S.hc?0:1;store.set('hc',S.hc);applyA11y();render()" aria-pressed="${!!S.hc}">고대비</button></div></div>
+  <header class="hd${isAdmin()?' hd-adm':''}"><div class="wrap hd-in">
     <a class="logo" href="#/H-01" aria-label="아트포트군산 홈">아트포트군산</a>
     <nav class="gnb" aria-label="주 메뉴">${L(GNB,m=>`<div class="gnb-item"><a href="#/${m.to}" class="${base.startsWith(m.g)?'on':''}">${m.n}</a>${m.sub?`<div class="gnb-sub">${L(m.sub,([t,to])=>`<a href="#/${to}">${t}</a>`)}</div>`:''}</div>`)}</nav>
     <div class="hd-r">
@@ -6598,6 +6832,7 @@ const evAud=c=>c==='문화예술교육'?['어린이','청소년']:['전체관람
 const evFee=(c,sup)=>c==='공연'&&!sup?'유료':'무료';
 const TODAY='2026-10-07';
 const evState=e=>e.end<TODAY?'종료':e.start>TODAY?'예정':'진행중';
+const evStB=e=>{const v=evState(e);return `<span class="badge ev-st ev-st-${v==='종료'?'end':v==='예정'?'pre':'on'}">${v}</span>`};
 const MAP_OUTLINE="1.00% 43.66%, 8.00% 42.91%, 15.00% 41.79%, 22.50% 41.42%, 29.50% 37.69%, 32.50% 35.07%, 36.00% 37.69%, 40.00% 40.30%, 43.50% 41.04%, 46.00% 35.07%, 47.50% 28.36%, 50.00% 22.01%, 55.00% 19.40%, 60.00% 16.79%, 65.00% 14.55%, 72.50% 9.70%, 78.00% 5.22%, 81.00% 2.24%, 82.25% 4.48%, 83.25% 9.70%, 84.75% 15.67%, 86.50% 21.27%, 90.00% 26.49%, 94.00% 29.48%, 96.25% 31.72%, 95.00% 36.57%, 93.00% 39.55%, 91.25% 44.78%, 89.50% 50.75%, 88.25% 56.72%, 86.25% 61.57%, 85.00% 67.16%, 82.50% 73.13%, 80.00% 77.61%, 76.00% 79.48%, 72.00% 82.46%, 70.00% 85.82%, 62.50% 86.57%, 56.00% 88.81%, 50.00% 89.93%, 42.50% 91.42%, 36.00% 93.28%, 30.00% 93.43%, 23.50% 92.16%, 21.00% 93.66%, 15.00% 96.27%, 10.00% 98.51%, 4.00% 97.76%, 1.50% 94.03%, 1.00% 87.31%, 3.50% 79.10%, 5.50% 71.64%, 3.00% 65.67%, 1.00% 58.96%";
 const MAP_GEO=[["나포면", "65.58% 14.32%, 72.54% 9.82%, 78.05% 5.34%, 80.98% 2.42%, 82.17% 4.54%, 83.16% 9.74%, 84.67% 15.72%, 85.68% 18.97%, 73.04% 32.64%", 76.29, 19.06], ["성산면", "45.66% 36.13%, 46.08% 35.13%, 47.58% 28.41%, 50.06% 22.13%, 55.03% 19.53%, 60.03% 16.92%, 65.03% 14.68%, 65.41% 14.42%, 72.91% 32.86%, 72.07% 37.95%, 67.45% 43.46%, 47.15% 40.57%", 59.73, 32.49], ["서수면", "85.75% 19.22%, 86.43% 21.35%, 89.95% 26.60%, 93.95% 29.59%, 96.14% 31.77%, 94.92% 36.49%, 92.93% 39.47%, 91.17% 44.72%, 89.42% 50.70%, 88.92% 53.06%, 72.25% 37.97%, 73.09% 32.92%", 84.65, 37.77], ["임피면", "88.86% 53.33%, 88.17% 56.66%, 86.17% 61.51%, 84.92% 67.11%, 82.43% 73.06%, 82.06% 73.72%, 68.20% 60.21%, 67.57% 43.66%, 72.16% 38.19%", 77.41, 57.19], ["개정면", "46.12% 51.58%, 47.17% 40.85%, 67.39% 43.72%, 68.02% 60.23%, 59.83% 72.46%, 51.44% 67.91%", 57.32, 56.71], ["대야면", "81.95% 73.93%, 79.95% 77.50%, 75.97% 79.35%, 71.94% 82.35%, 69.96% 85.69%, 63.29% 86.35%, 59.95% 72.65%, 68.12% 60.46%", 69.53, 76.14], ["회현면", "63.10% 86.37%, 62.49% 86.43%, 55.98% 88.67%, 49.99% 89.79%, 42.49% 91.29%, 40.35% 91.90%, 51.41% 68.18%, 59.78% 72.72%", 52.81, 83.09], ["옥산면", "40.10% 91.97%, 38.76% 92.36%, 32.73% 72.42%, 46.01% 51.83%, 51.28% 68.00%", 42.20, 73.74], ["옥구읍", "38.58% 92.41%, 35.99% 93.15%, 30.01% 93.30%, 23.49% 92.03%, 20.97% 93.53%, 18.11% 94.78%, 17.60% 70.28%, 32.56% 72.51%", 26.61, 84.77], ["옥서면", "17.93% 94.86%, 14.97% 96.14%, 9.99% 98.37%, 4.04% 97.63%, 1.59% 93.97%, 1.09% 87.34%, 3.58% 79.16%, 5.60% 71.63%, 3.08% 65.61%, 1.09% 58.93%, 1.09% 48.20%, 17.42% 70.20%", 9.24, 82.37], ["소룡동", "1.06% 43.74%, 8.01% 43.00%, 15.00% 41.88%, 17.31% 41.76%, 17.26% 44.55%, 16.91% 46.28%, 8.84% 58.32%, 1.06% 47.86%", 8.6, 47.2], ["미성동", "23.50% 70.94%, 17.54% 70.05%, 8.93% 58.44%, 16.94% 46.49%", 16.5, 60.06], ["해신동", "21.69% 41.53%, 22.51% 41.51%, 29.53% 37.77%, 29.78% 37.55%, 30.36% 42.83%, 27.90% 45.64%", 26.6, 41.9], ["월명동", "29.89% 37.45%, 32.50% 35.18%, 35.97% 37.77%, 36.59% 38.16%, 32.49% 44.29%, 30.48% 42.81%", 32.6, 39.6], ["중앙동", "36.71% 38.24%, 38.55% 39.45%, 36.88% 46.93%, 33.12% 46.93%, 32.57% 44.43%", 35.6, 43.6], ["삼학동", "28.77% 50.05%, 27.98% 45.78%, 30.44% 42.97%, 32.45% 44.47%, 33.02% 47.01%, 31.74% 51.28%, 31.72% 51.31%", 30.5, 47.4], ["신풍동", "17.43% 41.76%, 21.44% 41.55%, 27.86% 45.81%, 28.65% 50.08%, 26.25% 52.79%, 17.38% 44.52%", 23.0, 46.4], ["흥남동", "31.87% 51.28%, 33.12% 47.10%, 36.88% 47.10%, 38.24% 51.66%, 37.04% 53.35%", 35.2, 50.1], ["경암동", "38.63% 39.64%, 41.61% 48.48%, 38.48% 51.58%, 38.35% 51.58%, 36.98% 47.01%", 38.9, 47.2], ["구암동", "38.77% 39.60%, 39.98% 40.39%, 42.53% 40.93%, 46.36% 47.68%, 46.28% 48.42%, 41.73% 48.42%", 43.2, 45.4], ["개정동", "42.71% 40.97%, 43.53% 41.14%, 45.55% 36.30%, 47.03% 40.72%, 46.38% 47.45%", 45.9, 39.6], ["조촌동", "46.26% 48.60%, 45.97% 51.56%, 42.65% 56.71%, 38.60% 51.68%, 41.71% 48.60%", 42.8, 51.8], ["나운1동", "30.30% 71.95%, 26.31% 71.35%, 26.31% 52.94%, 28.73% 50.22%, 31.67% 51.47%", 28.7, 60.9], ["나운2동", "35.19% 68.27%, 32.60% 72.29%, 30.42% 71.96%, 31.79% 51.45%, 31.80% 51.44%, 36.99% 53.51%", 33.6, 61.5], ["나운3동", "26.19% 71.33%, 23.63% 70.96%, 17.02% 46.32%, 17.35% 44.70%, 26.19% 52.95%", 22.8, 58.5], ["수송동", "42.56% 56.84%, 35.34% 68.04%, 37.12% 53.49%, 38.33% 51.76%, 38.48% 51.76%", 38.4, 58.7]];
 const EUP_ORDER=['옥구읍','옥산면','회현면','임피면','서수면','대야면','개정면','성산면','나포면','옥도면','옥서면'];
@@ -6641,7 +6876,7 @@ PAGES['A2-01']=()=>{
   <aside class="box cal-side" style="padding:24px"><h3 class="h4">이달의 주요 일정</h3>${(()=>{const ym=`${y}-${String(m+1).padStart(2,'0')}`;const me=ym+'-31';const from=ym<TODAY.slice(0,7)?null:ym===TODAY.slice(0,7)?TODAY:ym+'-01';const up=from?evs.filter(e=>e.end>=from&&e.start<=me):[];return `<p class="tiny muted mt8 cal-side-n">${from?`${from===TODAY?'<span class="cal-today">오늘</span> ':''}${+from.slice(5,7)}월 ${+from.slice(8)}일부터 말일까지의 일정: <b>${up.length}</b>건`:'지난달 일정은 달력에서 확인하세요'}</p>${up.length?(()=>{const G=[];const last=new Date(+ym.slice(0,4),+ym.slice(5),0).getDate();for(let d=+from.slice(8);d<=last;d++){const k=`${ym}-${String(d).padStart(2,'0')}`;const es=up.filter(e=>e.start<=k&&e.end>=k).sort((a,b)=>((a.start===a.end)-(b.start===b.end))||a.start.localeCompare(b.start));if(es.length)G.push([k,es.map(e=>[e,k])])}return `<ul class="mlist cal-side-l mt8" tabindex="0" aria-label="이달의 주요 일정 목록">${L(G,([k,es])=>`<li><div class="md">${+k.slice(8)}<small>${'일월화수목금토'[new Date(k).getDay()]}</small></div><div class="dg">${L(es,([e,k])=>`<div class="dg-e"><span class="row" style="gap:8px"><span class="dot" style="background:var(--c-${evc(e)})"></span><a ${evLink(e)} style="font-weight:700">${e.title}</a></span><p class="tiny muted">${e.start===e.end?'':e.start===k?`<b class="dg-tag">일정 시작</b> ~${+e.end.slice(5,7)}.${+e.end.slice(8)} · `:e.end===k?'<b class="dg-tag">마지막 날</b> ':`<b class="dg-tag">일정 중간</b> ~${+e.end.slice(5,7)}.${+e.end.slice(8)} · `}${e.place}${e.aid&&A(e.aid).name!==e.place?` · <a class="link" href="#/A3-02?id=${e.aid}">${A(e.aid).name}</a>`:''}</p></div>`)}</div></li>`)}</ul>`})():`<p class="small muted mt16">${from?'남은 일정이 없습니다':''}</p>`}`})()}</aside></div>
   <h2 class="sec-t mt48">전체 일정</h2>${''}
   <div class="seg mt16 a201-tabs" role="tablist">${L(['전체',...CAT6,'재단·기관 일정'],t=>`<button class="${S.calTab===t?'on':''}" role="tab" aria-selected="${S.calTab===t}" onclick="S.calTab='${t}';render()">${t}</button>`)}</div><span class="c09-sel a201-sel mt16">${I('chev')}<select class="inp" aria-label="전체 일정 분야" onchange="S.calTab=this.value;render()">${L(['전체',...CAT6,'재단·기관 일정'],t=>`<option value="${t}" ${S.calTab===t?'selected':''}>${t==='전체'?'전체 분야':t}</option>`)}</select></span>
-  ${(()=>{const org=S.calTab==='재단·기관 일정';const ls=evs.filter(e=>org?evOrg(e):S.calTab==='전체'?true:e.cat===S.calTab);return ls.length?`<p class="small mt16">총 <b>${ls.length}</b>건</p><div class="grid4 mt16">${L(ls.slice(0,8),e=>`<a class="card wide" ${e.admin?evLink(e):`href="#/A3-09?id=${e.wid}"`}>${PH(e.admin?1:W(e.wid).t,'썸네일')}${e.sec==='선정'&&e.wid?`<span class="kind">${supYr(wyOf(e.wid))}</span>`:''}<div class="meta"><span class="row" style="gap:8px">${badge(e.cat,CATB[e.cat])}${e.sec==='선정'?supSeal(1,e.wid?wyOf(e.wid):null):''}</span><p class="nm mt8">${e.title}</p><p class="fd">${e.start.replaceAll('-','.')}${e.end!==e.start?' ~ '+e.end.slice(5).replace('-','.'):''}</p><p class="ln">${e.place}</p></div></a>`)}</div>${pager(Math.max(1,Math.ceil(ls.length/8)))}`:fEmpty('조건에 맞는 일정이 없습니다')})()}
+  ${(()=>{const org=S.calTab==='재단·기관 일정';const ls=evs.filter(e=>org?evOrg(e):S.calTab==='전체'?true:e.cat===S.calTab);return ls.length?`<p class="small mt16">총 <b>${ls.length}</b>건</p><div class="grid4 mt16">${L(ls.slice(0,8),e=>`<a class="card wide" ${e.admin?evLink(e):`href="#/A3-09?id=${e.wid}"`}>${PH(e.admin?1:W(e.wid).t,'썸네일')}${e.sec==='선정'&&e.wid?`<span class="kind">${supYr(wyOf(e.wid))}</span>`:''}<div class="meta"><span class="row" style="gap:8px">${badge(e.cat,CATB[e.cat])}${e.sec==='선정'?supSeal(1,e.wid?wyOf(e.wid):null):''}${evStB(e)}</span><p class="nm mt8">${e.title}</p><p class="fd">${e.start.replaceAll('-','.')}${e.end!==e.start?' ~ '+e.end.slice(5).replace('-','.'):''}</p><p class="ln">${e.place}</p></div></a>`)}</div>${pager(Math.max(1,Math.ceil(ls.length/8)))}`:fEmpty('조건에 맞는 일정이 없습니다')})()}
  </div></section>`)};
 PAGES['A2-02']=()=>{const d=Q.d||'2026-10-24';const e=eventsOn(d);return `<div class="dim" onclick="if(event.target===this)closeModal()"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="modal-h"><h2 id="mt">${d.replaceAll('-','. ')} (${'일월화수목금토'[new Date(d).getDay()]}) 일정 <span class="a22-n">${e.length}건</span></h2><button type="button" class="a22-close" onclick="closeModal()">${I('x')}닫기</button></div><div class="modal-b"><ul class="mlist a22-l">${L(e,x=>`<li style="grid-template-columns:8px 1fr 18px"><span class="dot" style="background:var(--c-${evc(x)});margin-top:8px"></span><div><a ${evLink(x)} style="font-weight:700">${evOrg(x)?'◆ ':''}${x.title}</a><p class="tiny muted">${x.cat||'재단·기관 일정'} · ${x.place}${x.aid&&A(x.aid).name!==x.place?` · <a class="link" href="#/A3-02?id=${x.aid}">${A(x.aid).name}</a>`:''}</p></div><a class="a22-go" ${evLink(x)} aria-label="${esc(x.title)} 바로가기">${I('r')}</a></li>`)}</ul></div></div></div>`};
 
@@ -6749,10 +6984,10 @@ function mdIns(i){const t=document.querySelector('.a403-ed textarea');if(!t)retu
 const MD_HELP=[['## 소제목','<b style="font-size:18px">소제목</b>'],['**굵게**','<b>굵게</b>'],['*기울임*','<i style="font-style:italic;margin-left:4px">기울임(비스듬한 글자)</i>'],['~~취소선~~','<s>취소선</s>'],['- 항목','•&nbsp; 항목'],['1. 항목','1.&nbsp; 항목'],['> 인용할 내용','<span class="mdh-q">인용할 내용</span>'],['[링크 글자](주소)','<a class="mdh-a">링크 글자</a>'],['![설명](이미지 주소)','<span style="color:#727171">이미지가 들어갑니다</span>'],['`코드`','<code class="mdh-c">코드</code>'],['| 제목 | 제목 |','표가 만들어집니다']];
 function mdHelp(){const m=document.getElementById('modal');m.innerHTML=`<div class="dim mdh-dim" onclick="if(event.target===this)mdClose(this)"><div class="modal mdh" role="dialog" aria-modal="true" aria-labelledby="mdh-t"><div class="mdh-h"><h2 id="mdh-t">마크다운 문법 안내</h2><button type="button" class="mdh-x" onclick="mdClose(this)">닫기 ${I('x')}</button></div><p class="mdh-d">본문에 아래처럼 입력하면 오른쪽 모양으로 보입니다. 도구 막대 버튼을 눌러도 같은 문법이 들어갑니다.</p><table class="mdh-t"><thead><tr><th scope="col">입력</th><th scope="col">보이는 모양</th></tr></thead><tbody>${L(MD_HELP,([a,b])=>`<tr><td><code>${esc(a)}</code></td><td>${b}</td></tr>`)}</tbody></table><div class="mdh-f"><button type="button" class="btn btn-pri" onclick="mdClose(this)">확인</button></div></div></div>`;document.querySelector('[data-md-help]')?.classList.add('on');setTimeout(()=>m.querySelector('.mdh-x')?.focus(),30)}
 function mdClose(el){document.querySelector('[data-md-help]')?.classList.remove('on');dimOut(el.closest('.dim'));const b=document.querySelector('[data-md-help]');if(b)b.focus()}
-S.a403Dr=S.a403Dr||[['2026.10.06 18:20','11월 예술인 네트워킹 모임 안내',ORG_BY],['2026.10.02 09:45','2027 군산시 문화예술진흥 지원사업 공모 안내(초안)',ORG_BY,'## 2027 군산시 문화예술진흥 지원사업 공모 안내(초안)\n\n안녕하세요, 군산문화관광재단입니다.\n\n- 일시: \n- 장소: \n- 문의: 063-443-4820\n![교류회 현장 사진](이미지1)\n| 지원 분야 | 지원 금액 |\n| --- | --- |\n| 시각 · 공연 | 최대 500만 원 |\n| 문학 · 다원예술 | 최대 300만 원 |\n',{rt:'2026-10-20T09:00',im:[{n:'교류회_현장.png',ow:1200,oh:800,a:'교류회 현장 사진'}],cal:{n:'지원사업 공모 설명회',f:'문화예술교육',d1:'2026-11-20',d2:'2026-11-22',t1:'',t2:'',p:'군산예술의전당 소공연장'}}],['2026.09.29 16:10','',ORG_BY],['2026.09.24 11:05','예술인등록신청 서류 보완 안내',ORG_BY],['2026.09.18 14:30','[교육] 하반기 생활문화 예술교육 강사 모집',ORG_BY]];
+S.a403Dr=S.a403Dr||[['2026.10.06 18:20','11월 예술인 네트워킹 모임 안내',ORG_BY],['2026.10.02 09:45','2027 군산시 문화예술진흥 지원사업 공모 안내(초안)',ORG_BY,'## 2027 군산시 문화예술진흥 지원사업 공모 안내(초안)\n\n안녕하세요, 군산문화관광재단입니다.\n\n- 일시: \n- 장소: \n- 문의: 063-443-4820\n![교류회 현장 사진](이미지1)\n| 지원 분야 | 지원 금액 |\n| --- | --- |\n| 시각 · 공연 | 최대 500만 원 |\n| 문학 · 다원예술 | 최대 300만 원 |\n',{rt:'2026-10-20T09:00',im:[{n:'교류회_현장.png',ow:1200,oh:800,w:200,a:'교류회 현장 사진'}],cal:{n:'지원사업 공모 설명회',f:'문화예술교육',d1:'2026-11-20',d2:'2026-11-22',t1:'',t2:'',p:'군산예술의전당 소공연장'}}],['2026.09.29 16:10','',ORG_BY],['2026.09.24 11:05','예술인등록신청 서류 보완 안내',ORG_BY],['2026.09.18 14:30','[교육] 하반기 생활문화 예술교육 강사 모집',ORG_BY]];
 function a403Keep(f){const s=document.getElementById('a403-subj'),b=document.getElementById('a403-body');const v=[s&&s.value,b&&b.value];f();keepRender();const s2=document.getElementById('a403-subj'),b2=document.getElementById('a403-body');if(s2)s2.value=v[0]||'';if(b2)b2.value=v[1]||''}
 function a403Save(){const s=document.getElementById('a403-subj'),b=document.getElementById('a403-body');const t=((s&&s.value)||'').trim(),x=((b&&b.value)||'').trim();if(!t&&!x){toast('저장할 제목이나 본문을 입력해 주세요');return}a403Keep(()=>S.a403Dr.unshift([nowStr().slice(0,16),t,isAdmin()?ORG_BY:'극단 물결',x]));toast('임시저장했습니다 · 아래 「공지사항 임시저장 목록」에서 다시 불러올 수 있습니다')}
-function a403Load(i){const d=S.a403Dr[i];if(!d)return;if(S.mdPv){S.mdPv=0;render()}const s=document.getElementById('a403-subj'),b=document.getElementById('a403-body');if(s)s.value=d[1];if(b)b.value=d[3]||('## '+(d[1]||'제목 없음')+'\n\n안녕하세요, 군산문화관광재단입니다.\n\n- 일시: \n- 장소: \n- 문의: 063-443-4820');if(b)S.a403Tx=b.value;if(d[4]){const x=d[4];if(x.im){S.a403Im.forEach(m=>{try{URL.revokeObjectURL(m.u)}catch(_){}});S.a403Im=x.im.map((m,k)=>{const id=(S.a403ImN=(S.a403ImN||0)+1);S.a403Tx=S.a403Tx.replace(`](이미지${k+1})`,`](이미지${id}\u0000)`);return {id,n:m.n,u:A403_EX,ow:m.ow,oh:m.oh,w:0,a:m.a}});S.a403Tx=S.a403Tx.replaceAll('\u0000','')}if(x.rt){S.a403Rsv=true;S.a403RT=x.rt}a403R()}const top=document.querySelector('.a403 .sec-t');if(top)top.scrollIntoView({behavior:'smooth',block:'start'});if(s)s.focus({preventScroll:true});toast('임시저장한 글을 불러왔습니다')}
+function a403Load(i){const d=S.a403Dr[i];if(!d)return;if(S.mdPv){S.mdPv=0;render()}const s=document.getElementById('a403-subj'),b=document.getElementById('a403-body');if(s)s.value=d[1];if(b)b.value=d[3]||('## '+(d[1]||'제목 없음')+'\n\n안녕하세요, 군산문화관광재단입니다.\n\n- 일시: \n- 장소: \n- 문의: 063-443-4820');if(b)S.a403Tx=b.value;if(d[4]){const x=d[4];if(x.im){S.a403Im.forEach(m=>{try{URL.revokeObjectURL(m.u)}catch(_){}});S.a403Im=x.im.map((m,k)=>{const id=(S.a403ImN=(S.a403ImN||0)+1);S.a403Tx=S.a403Tx.replace(`](이미지${k+1})`,`](이미지${id}\u0000)`);return {id,n:m.n,u:A403_EX,ow:m.ow,oh:m.oh,w:m.w||0,a:m.a}});S.a403Tx=S.a403Tx.replaceAll('\u0000','')}if(x.rt){S.a403Rsv=true;S.a403RT=x.rt}a403R()}const top=document.querySelector('.a403 .sec-t');if(top)top.scrollIntoView({behavior:'smooth',block:'start'});if(s)s.focus({preventScroll:true});toast('임시저장한 글을 불러왔습니다')}
 function a403DrDel(i){const d=S.a403Dr[i];if(!d||!confirm(`‘${d[1]||'(제목 없음)'}’ 임시저장 글을 삭제하시겠습니까?`))return;a403Keep(()=>S.a403Dr.splice(i,1));toast('임시저장 글을 삭제했습니다')}
 function a403Drafts(){return `<div class="a403-dr" id="a403-dr"><h2 class="a403-drt">공지사항 임시저장 목록</h2><p class="a403-drd">[임시저장]한 글입니다. [불러오기]를 누르면 위 글쓰기 칸에 그대로 채워집니다.</p><div class="a403-drsc" tabindex="0" role="region" aria-label="공지사항 임시저장 목록"><table class="a403-drtb"><thead><tr><th scope="col">저장일시</th><th scope="col">제목</th><th scope="col">작성자</th><th scope="col"><span class="sr">관리</span></th></tr></thead><tbody>${S.a403Dr.map((d,i)=>`<tr><td>${d[0]}</td><td><b>${d[1]?esc(d[1]):'(제목 없음)'}</b></td><td>${esc(d[2])}</td><td><span class="a403-drb"><button type="button" class="btn btn-line btn-xs" onclick="a403Load(${i})">불러오기</button><button type="button" class="btn btn-line btn-xs" onclick="a403DrDel(${i})">삭제</button></span></td></tr>`).join('')}</tbody></table>${S.a403Dr.length?'':'<p class="a403-dre">임시저장한 글이 없습니다.</p>'}</div></div>`}
 /* A4-03 본문 이미지 — 올리기 · 설명 · 크기 조절 */
@@ -6855,14 +7090,14 @@ function a403DdClose(){document.querySelectorAll('.a403-dd').forEach(x=>x.hidden
 document.addEventListener('click',e=>{if(!e.target.closest('.a403-ddw'))a403DdClose()});
 const a403TbX=()=>`<span class="a403-ddw"><button type="button" class="a403-ddb" aria-haspopup="true" aria-expanded="false" aria-controls="a403-dd-fs" onclick="a403Dd('fs',this)"><span id="a403-fsl">크기 ${S.a403Fs||16}</span> ▾</button><div class="a403-dd a403-dd-fs" id="a403-dd-fs" role="menu" hidden>${L(A403_SZ,p=>`<button type="button" role="menuitemradio" aria-checked="${(S.a403Fs||16)===p}" class="${(S.a403Fs||16)===p?'on':''}" onmousedown="event.preventDefault()" onclick="a403Fs(${p})">${p}${p===16?' (기본)':''}</button>`)}</div></span><span class="a403-ddw"><button type="button" class="a403-ddb" aria-haspopup="true" aria-expanded="false" aria-controls="a403-dd-fc" onclick="a403Dd('fc',this)"><i class="a403-fcs" id="a403-fcs" style="background:${S.a403Fc||'#26292B'}" aria-hidden="true"></i>글자색 ▾</button><div class="a403-dd a403-dd-fc" id="a403-dd-fc" role="menu" hidden>${L(A403_CL,([g,cs])=>`<p>${g}</p><div class="a403-sw">${L(cs,([n,c])=>`<button type="button" role="menuitemradio" aria-checked="${(S.a403Fc||'#26292B')===c}" aria-label="${n}" class="${(S.a403Fc||'#26292B')===c?'on':''}" onmousedown="event.preventDefault()" onclick="a403Fc('${c}','${n}')"><i style="background:${c}"></i><span>${n}</span></button>`)}</div>`)}<p class="a403-ddn">모든 색은 흰 바탕 대비 4.5 : 1 이상</p></div></span>`;
 function a403Save(){const s=document.getElementById('a403-subj');const t=((s&&s.value)||'').trim(),x=a403Tx().trim();if(!t&&!x){toast('저장할 제목이나 본문을 입력해 주세요');return}a403Keep(()=>S.a403Dr.unshift([nowStr().slice(0,16),t,isAdmin()?ORG_BY:'극단 물결',x]));toast('임시저장했습니다 · 아래 「공지사항 임시저장 목록」에서 다시 불러올 수 있습니다')}
-function a403Load(i){const d=S.a403Dr[i];if(!d)return;const s=document.getElementById('a403-subj');const sv=d[1];S.a403Tx=d[3]||('## '+(d[1]||'제목 없음')+'\n\n안녕하세요, 군산문화관광재단입니다.\n\n- 일시: \n- 장소: \n- 문의: 063-443-4820');if(d[4]){const x=d[4];if(x.im){S.a403Im.forEach(m=>{try{URL.revokeObjectURL(m.u)}catch(_){}});S.a403Im=x.im.map((m,k)=>{const id=(S.a403ImN=(S.a403ImN||0)+1);S.a403Tx=S.a403Tx.replace(`](이미지${k+1})`,`](이미지${id}\u0000)`);return {id,n:m.n,u:A403_EX,ow:m.ow,oh:m.oh,w:0,a:m.a}});S.a403Tx=S.a403Tx.replaceAll('\u0000','')}if(x.rt){S.a403Rsv=true;S.a403RT=x.rt}if(x.cal){S.a403Cal=true;S.a403CalD={...x.cal}}}render();const s2=document.getElementById('a403-subj');if(s2)s2.value=sv;const top=document.querySelector('.a403 .sec-t');if(top)top.scrollIntoView({behavior:'smooth',block:'start'});if(s2)s2.focus({preventScroll:true});toast('임시저장한 글을 불러왔습니다')}
+function a403Load(i){const d=S.a403Dr[i];if(!d)return;const s=document.getElementById('a403-subj');const sv=d[1];S.a403Tx=d[3]||('## '+(d[1]||'제목 없음')+'\n\n안녕하세요, 군산문화관광재단입니다.\n\n- 일시: \n- 장소: \n- 문의: 063-443-4820');if(d[4]){const x=d[4];if(x.im){S.a403Im.forEach(m=>{try{URL.revokeObjectURL(m.u)}catch(_){}});S.a403Im=x.im.map((m,k)=>{const id=(S.a403ImN=(S.a403ImN||0)+1);S.a403Tx=S.a403Tx.replace(`](이미지${k+1})`,`](이미지${id}\u0000)`);return {id,n:m.n,u:A403_EX,ow:m.ow,oh:m.oh,w:m.w||0,a:m.a}});S.a403Tx=S.a403Tx.replaceAll('\u0000','')}if(x.rt){S.a403Rsv=true;S.a403RT=x.rt}if(x.cal){S.a403Cal=true;S.a403CalD={...x.cal}}}render();const s2=document.getElementById('a403-subj');if(s2)s2.value=sv;const top=document.querySelector('.a403 .sec-t');if(top)top.scrollIntoView({behavior:'smooth',block:'start'});if(s2)s2.focus({preventScroll:true});toast('임시저장한 글을 불러왔습니다')}
 function a403CalSet(k,v){S.a403CalD=S.a403CalD||{};S.a403CalD[k]=v}
-function a403CalOk(){if(!S.a403Cal)return true;const d=S.a403CalD||{};const m=!(d.n||'').trim()?'예술캘린더 일정명을 입력해 주세요.':!d.f?'예술캘린더 분야를 골라 주세요.':!d.d1||!d.d2?'예술캘린더 일정 기간을 모두 골라 주세요.':d.d2<d.d1?'일정 종료일은 시작일과 같거나 뒤여야 합니다.':'';const e=document.getElementById('a403-cerr');if(e){e.textContent=m;e.hidden=!m}if(m){toast(m);return false}return true}
+function a403CalOk(){if(!S.a403Cal)return true;const d=S.a403CalD||{};const m=!(d.n||'').trim()?'예술캘린더 일정명을 입력해 주세요.':!d.d1||!d.d2?'예술캘린더 일정 기간을 모두 골라 주세요.':d.d2<d.d1?'일정 종료일은 시작일과 같거나 뒤여야 합니다.':'';const e=document.getElementById('a403-cerr');if(e){e.textContent=m;e.hidden=!m}if(m){toast(m);return false}return true}
 const a403CalF=()=>{const d=S.a403CalD||{};return `<label class="chk"><input type="checkbox" id="a403-calc" aria-controls="a403-cal" ${S.a403Cal?'checked':''} onchange="S.a403Cal=this.checked;document.getElementById('a403-cal').hidden=!this.checked"> 예술캘린더에 「재단·기관 일정」으로 함께 등록</label>
  <div class="a403-cal" id="a403-cal" ${S.a403Cal?'':'hidden'}>
   <div class="a403-cr"><label for="a403-cn">일정명 <em class="req" aria-label="필수">*</em></label><input class="inp" id="a403-cn" value="${esc(d.n||'')}" oninput="a403CalSet('n',this.value)"></div>
-  <div class="a403-cr"><span id="a403-cfl">분야 <em class="req" aria-label="필수">*</em></span><div class="chips" role="radiogroup" aria-labelledby="a403-cfl">${L(CAT6,k=>`<button type="button" class="chip ${d.f===k?'on':''}" role="radio" aria-checked="${d.f===k}" onclick="a403CalSet('f','${k}');this.parentNode.querySelectorAll('.chip').forEach(x=>{const on=x===this;x.classList.toggle('on',on);x.setAttribute('aria-checked',on)})">${k}</button>`)}</div></div>
-  <div class="a403-cr a403-cr2"><span id="a403-cdl">일정 기간 <em class="req" aria-label="필수">*</em></span><div class="a403-cdt" role="group" aria-labelledby="a403-cdl"><input class="inp" type="date" value="${d.d1||''}" aria-label="일정 시작일" onchange="a403CalSet('d1',this.value)"><span aria-hidden="true">~</span><input class="inp" type="date" value="${d.d2||''}" aria-label="일정 종료일" onchange="a403CalSet('d2',this.value)"></div><span class="a403-ctl" id="a403-ctl">시간</span><div class="a403-cdt a403-ctm" role="group" aria-labelledby="a403-ctl"><input class="inp" placeholder="10:00" inputmode="numeric" maxlength="5" value="${d.t1||''}" aria-label="시작 시간 (선택)" oninput="a403CalSet('t1',this.value)"><span aria-hidden="true">~</span><input class="inp" placeholder="17:00" inputmode="numeric" maxlength="5" value="${d.t2||''}" aria-label="종료 시간 (선택)" oninput="a403CalSet('t2',this.value)"></div></div>
+  <div class="a403-cr"><span id="a403-cfl">분야</span><div class="chips" role="radiogroup" aria-labelledby="a403-cfl">${L(CAT6,k=>`<button type="button" class="chip ${d.f===k?'on':''}" role="radio" aria-checked="${d.f===k}" onclick="const sel=!this.classList.contains('on');a403CalSet('f',sel?'${k}':'');this.parentNode.querySelectorAll('.chip').forEach(x=>{const on=sel&&x===this;x.classList.toggle('on',on);x.setAttribute('aria-checked',on)})">${k}</button>`)}</div></div>
+  <div class="a403-cr a403-cr2"><span id="a403-cdl">일정 기간 <em class="req" aria-label="필수">*</em></span><div class="a403-cdt" role="group" aria-labelledby="a403-cdl"><input class="inp" type="date" value="${d.d1||''}" aria-label="일정 시작일" onchange="a403CalSet('d1',this.value)"><span aria-hidden="true">~</span><input class="inp" type="date" value="${d.d2||''}" aria-label="일정 종료일" onchange="a403CalSet('d2',this.value)"></div><span class="a403-ctl" id="a403-ctl">시간 (선택)</span><div class="a403-cdt a403-ctm" role="group" aria-labelledby="a403-ctl"><input class="inp" placeholder="10:00" inputmode="numeric" maxlength="5" value="${d.t1||''}" aria-label="시작 시간 (선택)" oninput="a403CalSet('t1',this.value)"><span aria-hidden="true">~</span><input class="inp" placeholder="17:00" inputmode="numeric" maxlength="5" value="${d.t2||''}" aria-label="종료 시간 (선택)" oninput="a403CalSet('t2',this.value)"></div></div>
   <div class="a403-cr"><label for="a403-cp">장소</label><input class="inp" id="a403-cp" value="${esc(d.p||'')}" oninput="a403CalSet('p',this.value)"></div>
  </div><p class="help">달력의 「재단·기관 일정」에 표시되고, 달력에서 일정을 누르면 이 공지로 이동합니다. 공지를 수정·삭제하면 일정도 함께 바뀝니다.</p><p class="err" id="a403-cerr" hidden></p>`};
 
@@ -7534,7 +7769,7 @@ const rvPv=(html,where,priv)=>`<div class="rv-pv" onclick="rvPvClick(event)"><p 
 const rvHist=rows=>{const nw=(S.rvNew||'').split('|');const isNew=i=>nw[0]===S.rvKey&&i>=+nw[1];const ri=rows.map((r,i)=>[r,i]);const H=ri.filter(([r])=>r[2]!=='직접 수정'),E=ri.filter(([r])=>r[2]==='직접 수정');return `<div class="panel" id="rv-hist"><div class="panel-h"><h2>보완 이력</h2>${admLock('수정 불가 · 3년 보관')}</div>${H.length?`<div class="adm-scroll">${tbl(['회차','항목','처리','사유','식별자','성명','처리일시','제출일시'],H.map(([r,i])=>tr(r.slice(0,5).concat([r[4]==='admin'?'홍길동':'—'],r.slice(5)),{cls:isNew(i)?'rv-new':''})))}</div>`:'<p class="small muted">아직 처리 이력이 없습니다.</p>'}<h3 class="h4 mt24" style="margin-bottom:8px">항목 수정 기록</h3>${E.length?`<div class="adm-scroll">${tbl(['항목','수정 내용','식별자','성명','처리일시'],E.map(([r,i])=>tr([r[1],r[3],r[4],r[4]==='admin'?'홍길동':'—',r[5]],{cls:isNew(i)?'rv-new':''})))}</div>`:'<p class="small muted">관리자가 직접 고친 항목이 없습니다.</p>'}${''}</div>`};
 function rvRegPage(){const r0=REG_Q[+(Q.r??2)]||REG_Q[2];const r=Q.aid&&r0.aid!==Q.aid&&A(Q.aid)?Object.assign({},r0,{n:A(Q.aid).name,t:A(Q.aid).type,aid:Q.aid}):r0;const a0=A(r.aid);const a=Object.assign({},a0,{name:r.n,type:r.t});const cmp=r.k==='수정본'&&S.cmpOn;const typ=r.t==='개인'?'개인 예술인':r.t==='단체'?'예술단체':'문화예술기관';
  const addr='전북특별자치도 군산시 해망로 00 ('+a.dong+')';const files=['2026_활동_도록.pdf','활동_증빙_사진.zip','활동_확인서.pdf'];
- const rows=[['기본정보','성명(활동명)',r.n,'공개'],['기본정보','회원 유형',typ,'공개'],r.t==='단체'?['기본정보','설립일',a.founded||'2015.05','공개',0,1,'mlock']:null,r.t==='개인'?['기본정보','성별','여','비공개',0,1,'mlock']:null,['기본정보','연락처','010-****-5678','비공개',0,1,'mem',r.uid,r.n],['기본정보','이메일',r.uid.slice(0,2)+'***@example.com','비공개',0,1,'mem',r.uid,r.n],['기본정보','전체 주소','군산시 ○○로 ** ('+a.dong+')<br><span class="tiny muted">공개 화면에는 「'+a.dong+'」만 표시</span>','비공개',0,1,'mem',r.uid,r.n],
+ const rows=[['기본정보','성명 · 활동명',r.n,'공개'],['기본정보','회원 유형',typ,'공개'],r.t==='단체'?['기본정보','설립일',a.founded||'2015.05','공개',0,1,'mlock']:null,r.t==='개인'?['기본정보','성별','여','비공개',0,1,'mlock']:null,['기본정보','연락처','010-****-5678','비공개',0,1,'mem',r.uid,r.n],['기본정보','이메일',r.uid.slice(0,2)+'***@example.com','비공개',0,1,'mem',r.uid,r.n],['기본정보','전체 주소','군산시 ○○로 ** ('+a.dong+')<br><span class="tiny muted">공개 화면에는 「'+a.dong+'」만 표시</span>','비공개',0,1,'mem',r.uid,r.n],
   ['활동분야','분야 · 세부장르',a.field+' · '+a.genre,'공개'],['소개정보','대표 이미지',rvImgs([a.t||1],'대표이미지'),'공개',0,1,'img'],
   ['소개정보','한 줄 소개',cmp?`<span class="diff-old">포구 사람들을 담는 사진가</span> → <span class="diff-new">${a.line}</span>`:a.line,'공개',1],['소개정보','상세 소개',PF_TXT.intro,'공개'],
   ['활동이력','주요 활동',rvList(PF_TXT.major),'공개'],['활동이력','전시·공연·활동',(cmp?'<span class="diff-new">+ 2026 포구 사진 30년전 참여</span>':'')+rvList(PF_TXT.hist),'공개',1],['활동이력','학력·경력',rvList(PF_TXT.edu),'공개'],['활동이력','수상내역',rvList(PF_TXT.award),'공개'],['활동이력','지원사업 선정',rvList(PF_TXT.sup),'공개'],
@@ -7659,7 +7894,7 @@ PAGES['B-07']=()=>{const tab=S.b07tab||'m';const ym=S.b07m||'2026-10';const [yy,
 PAGES['B-08']=()=>{const so=S.b08s||'d';const rs=[NOTICES[0],NOTICES[1],NOTICE_RSV,NOTICES[2],NOTICES[3],NOTICES[5],NOTICES[6]].map(n=>({...n,d:n.d.replaceAll('-','.')}));const pin=rs.filter(pinOn),rsv=rs.filter(n=>n.rsv&&!pinOn(n));let nor=rs.filter(n=>!pinOn(n)&&!n.rsv).sort((a,b)=>b.d.localeCompare(a.d));if(so==='v')nor=[...nor].sort((a,b)=>b.v-a.v);
  const sb=(k,t)=>`<button type="button" class="${so===k?'on':''}" aria-pressed="${so===k}" onclick="S.b08s='${k}';render()">${t}</button>`;
  return adm('B-08','공지사항 관리·글쓰기 권한',`<div class="panel"><div class="panel-h"><h2>공지사항</h2><div class="row b2-hr"><div class="inpw b2-srch">${I('search')}<input class="inp" placeholder="제목·작성자 검색" aria-label="제목·작성자 검색"></div><div class="seg b2-sort" role="group" aria-label="정렬">${sb('d','최신순')}${sb('v','조회순')}</div><a class="btn btn-pri btn-sm" href="#/A4-03">${I('pen')} 글쓰기</a></div></div>${tbl(['번호','제목','작성자','작성일','상태','조회수','노출 기간','대상',''],pin.concat(rsv,nor).map(n=>tr([pinOn(n)?`<span class="b2-nb">${badge('공지','b-info')}</span>`:n.rsv?`<span class="b2-nb">${sbadge('예약')}</span>`:`<span class="b2-no">${nor.indexOf(n)+1}</span>`,`<b>${n.title}</b>${n.pin?`<span class="b08-pp ${pinOn(n)?'':'off'}">${pinOn(n)?'고정 기간 '+pinFmt(n):pinFmt(n).replace(/ ~ /,'~')+' 고정 기간 지나 자동 해제'}</span>`:''}${n.rsv?`<span class="b08-pp rsv">예약 게시 ${n.rsv.slice(0,10).replaceAll('-','.')} ${n.rsv.slice(11)}</span>`:''}`,n.by,n.d,n.rsv?`<span class="b2-rsv">${sbadge('예약')}</span>`:'게시',n.rsv?'—':n.v.toLocaleString(),n.xf||n.xt?`${(n.xf||'').replaceAll('-','.')} ~ ${(n.xt||'').replaceAll('-','.')}`:'제한 없음',n.aud||'전체',`<div class="row" style="gap:4px;flex-wrap:nowrap"><button class="btn btn-line btn-xs">${pinOn(n)?'고정 해제':'상단 고정'}</button><a class="btn btn-line btn-xs" href="#/A4-03">수정</a><button class="btn btn-ghost btn-xs">삭제</button></div>`],{cls:pinOn(n)?'pin':''})))}${pager(2)}${''}</div>
- <div class="panel"><div class="panel-h"><h2>글쓰기 권한 회원</h2><div class="row b2-hr"><div class="inpw b2-srch">${I('search')}<input class="inp" placeholder="예술단체·기관 회원 검색" aria-label="예술단체·기관 회원 검색"></div><button class="btn btn-pri btn-sm">권한 부여</button></div></div>${tbl(['회원','유형','부여일','부여자',''],[['극단 물결','단체','2026.10.02'],['바닷길예술교육센터','기관','2026.09.29'],['항구마을 문화예술협동조합','기관','2026.09.20']].map(([m,t,d])=>tr([`<b>${m}</b>`,t,d,admNm(d),`<button class="btn btn-line btn-xs" onclick="rmRow(this,'글쓰기 권한을 회수하시겠습니까?','권한을 회수했습니다 · 변경 이력에 기록되었습니다')">권한 회수하기</button>`])))}${pager(1)}<p class="tiny muted mt8">권한 변경 이력이 기록됩니다.</p></div>`)};
+ <div class="panel"><div class="panel-h"><h2>글쓰기 권한 회원</h2><div class="row b2-hr"><div class="inpw b2-srch">${I('search')}<input class="inp" placeholder="예술단체·기관 회원 검색" aria-label="예술단체·기관 회원 검색"></div><button class="btn btn-pri btn-sm">권한 부여</button></div></div>${tbl(['회원','유형','부여일','부여자',''],[['극단 물결','단체','2026.10.02'],['바닷길예술교육센터','기관','2026.09.29'],['항구마을 문화예술협동조합','기관','2026.09.20']].map(([m,t,d])=>tr([`<b>${m}</b>`,t,d,'홍길동',`<button class="btn btn-line btn-xs" onclick="rmRow(this,'글쓰기 권한을 회수하시겠습니까?','권한을 회수했습니다 · 변경 이력에 기록되었습니다')">권한 회수하기</button>`])))}${pager(1)}<p class="tiny muted mt8">권한 변경 이력이 기록됩니다.</p></div>`)};
 S.yb=S.yb||[{y:2027,t:'2027 문화예술진흥 지원사업'},{y:2026,t:'2026 문화예술진흥 지원사업',hide:true},{y:2025,t:'2025 문화예술진흥 지원사업',hide:true}];
 function ybVisAsk(i){const b=S.yb[i];const cur=b.hide?'미노출':'노출',nv=b.hide?'노출':'미노출';const last=!b.hide&&S.yb.filter(x=>!x.hide).length===1;const eff=b.hide?`공개 화면(문화예술진흥 지원사업) 상단에 <b>${b.y}</b> 버튼이 바로 나타납니다.`:`공개 화면(문화예술진흥 지원사업) 상단에서 <b>${b.y}</b> 버튼이 바로 사라집니다.`+(last?' 노출 중인 연도가 이 연도뿐이라 연도 줄 전체가 숨겨집니다.':'');dlg('공개 화면 노출 변경',`<p class="small muted">상단 연도 버튼</p><p class="h4 mt8">${b.y} · ${esc(b.t)}</p><div class="box-p mt16 row" style="padding:16px 20px;gap:16px;justify-content:center;font-size:1rem">현재 ${badge(cur,cur==='노출'?'b-ok':'')} <span class="muted">→</span> 변경 ${badge(nv,nv==='노출'?'b-ok':'')}</div><div class="mt16">${callout('<b>변경하면 공개 화면에 바로 반영됩니다.</b> '+eff+' 게시물과 지정 연도는 그대로입니다.','warn')}</div>`,`<button class="btn btn-line" onclick="closeDlg()">취소</button><button class="btn btn-pri" onclick="closeDlg();setTimeout(()=>ybVis(${i}),170)">변경하기</button>`)}
 function ybVis(i){const b=S.yb[i];b.hide=!b.hide;ybLog('노출 변경',b.y+' · '+b.t,b.hide?'노출 → 미노출':'미노출 → 노출');keepRender();setTimeout(()=>{const x=document.querySelector(`.yb-t tbody tr[data-i="${i}"] .switch`);x&&x.focus()},30);toast(`${b.y}년 버튼을 공개 화면에서 ${b.hide?'숨겼습니다':'보이게 했습니다'} · 게시물과 지정 연도는 그대로 · 처리 이력에 기록했습니다`)}S.wY=S.wY||{};S.wOff=S.wOff||{};
@@ -7693,14 +7928,14 @@ function wySet(id,ip){const v=ip.value.replace(/\D/g,'').slice(0,4);ip.value=v;c
  er.textContent=m;er.hidden=!m;ip.classList.toggle('is-err',!!m);if(m){toast(m);return}const o=wyOf(id);if(o===+v)return;const w=W(id);const nob=!ybYears().includes(+v);
  dlg('지정 연도 변경',`<p class="small muted">지원사업 선정 ${w.kind}</p><p class="h4 mt8">${esc(w.title)} · ${esc(A(w.aid).name)}</p><div class="box-p mt16 row" style="padding:16px 20px;gap:16px;justify-content:center;font-size:1rem">현재 <b>${o===null?'(비어 있음)':o}</b> <span class="muted">→</span> 변경 <b>${v}</b></div><div class="mt16">${callout('<b>변경하면 공개 화면에 바로 반영됩니다.</b> 예술창고 카드 · 상세의 이미지 왼쪽 위 연도 숫자가 '+v+'(으)로 바뀝니다.'+(nob?' <b>'+v+'</b>년은 상단 연도 버튼에 없어 「문화예술진흥 지원사업」 화면의 연도별 목록에는 나오지 않습니다(목록에 「연도 버튼 없음」 표시 — 연도 버튼을 추가하면 모아 볼 수 있습니다).':''),'warn')}</div><div class="mt16">${F('변경 사유',`<textarea class="inp" id="wy-why" maxlength="2000" style="min-height:72px" aria-label="변경 사유" oninput="this.classList.remove('is-err');document.getElementById('wy-why-err').hidden=true"></textarea><p class="err" id="wy-why-err" hidden>변경 사유를 입력해 주세요.</p>`,{cls:'stack',req:1,help:'사유는 처리 이력에 남습니다(2,000자 이내).<br>사유에 개인정보(연락처·주소 등)를 적지 마세요 — 처리 이력에 원문이 남습니다.'})}</div>`,`<button class="btn btn-line" onclick="closeDlg();const i=document.getElementById('wy-${id}');if(i)i.value='${o===null?'':o}'">취소</button><button class="btn btn-pri" onclick="wyApply('${id}',${v})">변경하기</button>`)}
 function wyApply(id,v){const w=document.getElementById('wy-why');const why=w?w.value.trim():'';if(w&&!why){w.classList.add('is-err');document.getElementById('wy-why-err').hidden=false;w.focus();return}closeDlg();const o=wyOf(id);S.wY[id]=v;ybLog('지정 연도 변경',W(id).title,`${o===null?'(비어 있음)':o} → ${v}`+(why?' · 사유: '+esc(why):''));keepRender();toast(`지정 연도를 ${v}년으로 바꿨습니다 · 처리 이력에 기록했습니다`)}
-function wyOff(id){const w=W(id);dlg('지원사업 선정 해제',`<p class="small muted">지원사업 선정 ${w.kind}</p><p class="h4 mt8">${esc(w.title)} · ${esc(A(w.aid).name)}</p><div class="mt16">${callout('선정을 해제하면 「문화예술진흥 지원사업」 목록에서 바로 내려갑니다. 작품·활동 글은 그대로입니다.','warn')}</div><div class="mt16">${F('변경 사유',`<textarea class="inp" id="wo-why" maxlength="2000" style="min-height:72px" aria-label="변경 사유" oninput="this.classList.remove('is-err');document.getElementById('wo-why-err').hidden=true"></textarea><p class="err" id="wo-why-err" hidden>변경 사유를 입력해 주세요.</p>`,{cls:'stack',req:1,help:'사유는 처리 이력에 남습니다(2,000자 이내).<br>사유에 개인정보(연락처·주소 등)를 적지 마세요 — 처리 이력에 원문이 남습니다.'})}</div>`,`<button class="btn btn-line" onclick="closeDlg()">취소</button><button class="btn btn-pri" onclick="wyOffGo('${id}')">선정 해제</button>`)}
-function wyOffGo(id){const t=document.getElementById('wo-why');const why=t.value.trim();if(!why){t.classList.add('is-err');document.getElementById('wo-why-err').hidden=false;t.focus();return}closeDlg();const w=W(id);S.wOff[id]=1;ybLog('선정 해제',w.title,'「문화예술진흥 지원사업」 목록에서 내림 · 사유: '+esc(why));keepRender();toast('선정을 해제했습니다 · 처리 이력에 기록했습니다')}
+function wyOff(id){const w=W(id);dlg('지원사업 연동 해제',`<p class="small muted">지원사업 선정 ${w.kind}</p><p class="h4 mt8">${esc(w.title)} · ${esc(A(w.aid).name)}</p><div class="mt16">${callout('연동을 해제하면 「문화예술진흥 지원사업」 목록에서 바로 내려갑니다. 작품·활동 글은 그대로입니다.','warn')}</div><div class="mt16">${F('변경 사유',`<textarea class="inp" id="wo-why" maxlength="2000" style="min-height:72px" aria-label="변경 사유" oninput="this.classList.remove('is-err');document.getElementById('wo-why-err').hidden=true"></textarea><p class="err" id="wo-why-err" hidden>변경 사유를 입력해 주세요.</p>`,{cls:'stack',req:1,help:'사유는 처리 이력에 남습니다(2,000자 이내).<br>사유에 개인정보(연락처·주소 등)를 적지 마세요 — 처리 이력에 원문이 남습니다.'})}</div>`,`<button class="btn btn-line" onclick="closeDlg()">취소</button><button class="btn btn-pri" onclick="wyOffGo('${id}')">연동 해제</button>`)}
+function wyOffGo(id){const t=document.getElementById('wo-why');const why=t.value.trim();if(!why){t.classList.add('is-err');document.getElementById('wo-why-err').hidden=false;t.focus();return}closeDlg();const w=W(id);S.wOff[id]=1;ybLog('연동 해제',w.title,'「문화예술진흥 지원사업」 목록에서 내림 · 사유: '+esc(why));keepRender();toast('선정을 해제했습니다 · 처리 이력에 기록했습니다')}
 document.addEventListener('click',e=>{if(!e.target.closest('.yr-combo'))document.querySelectorAll('.yr-list').forEach(u=>u.hidden=true)});
 PAGES['B-09']=()=>{const ed=S.ybEd;const ys=ybYears();const sw=WORKS.filter(w=>w.support&&!S.wOff[w.id]);
  const rows=S.yb.map((b,i)=>ed===i?ybForm(i,b):`<tr draggable="true" data-i="${i}" ondragstart="ybDS(event,${i})" ondragover="ybDO(event)" ondragleave="this.classList.remove('drop')" ondrop="ybDrop(event,${i})" ondragend="ybDE()"><td><span class="row" style="gap:6px;flex-wrap:nowrap"><span class="yb-h" title="끌어서 순서 바꾸기">${I('drag')}</span>${i+1}<span class="yb-mv"><button type="button" aria-label="${b.y}년 버튼 위로" onclick="ybMove(${i},-1)" ${i?'':'disabled'}>↑</button><button type="button" aria-label="${b.y}년 버튼 아래로" onclick="ybMove(${i},1)" ${i<S.yb.length-1?'':'disabled'}>↓</button></span></span></td><td><b>${b.y}</b></td><td>${esc(b.t)}</td><td>${ybCount(b.y)}건</td><td><span class="row yb-vis" style="gap:8px;flex-wrap:nowrap"><span class="switch ${b.hide?'':'on'}" role="switch" tabindex="0" aria-checked="${!b.hide}" aria-label="${b.y}년 버튼 공개 화면 노출" onclick="ybVisAsk(${i})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();ybVisAsk(${i})}"></span><span class="small ${b.hide?'muted':''}">${b.hide?'미노출':'노출'}</span></span></td><td><div class="row" style="gap:4px;flex-wrap:nowrap"><button class="btn btn-line btn-xs" onclick="S.ybEd=${i};keepRender();setTimeout(()=>document.getElementById('yb-y').focus(),30)">수정</button><button class="btn btn-ghost btn-xs" onclick="ybDel(${i})">삭제</button></div></td></tr>`).join('')+(ed==='new'?ybForm('new'):'');
  return adm('B-09','문화예술진흥 지원사업 관리',`<div class="panel"><div class="panel-h"><h2>상단 연도 버튼 필터</h2><button class="btn btn-pri btn-sm" onclick="S.ybEd='new';keepRender();setTimeout(()=>document.getElementById('yb-y').focus(),30)" ${ed==='new'?'disabled':''}>${I('plus')} 연도 추가</button></div>
  <div class="tblw"><table class="tbl yb-t"><thead><tr><th>순서</th><th>연도</th><th>구분</th><th>게시물</th><th>공개 화면 노출</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>${pager(1)}<p class="tiny muted mt8">왼쪽 손잡이를 끌거나 ↑ ↓ 버튼으로 순서를 바꿉니다. 연도는 숫자 4자리이며, 공개 화면 연도 버튼에는 연도만 보입니다(구분은 관리용 이름). 지원사업 선정 작품·활동의 카드 · 상세에는 제목 옆 「지원사업 선정」 배지와 이미지 왼쪽 위 지정 연도(숫자)가 표시됩니다. 연도 버튼을 삭제해도 게시물과 그 연도로 지정된 작품·활동의 지정 연도는 그대로 남습니다(목록에 「연도 버튼 없음」 표시). 「공개 화면 노출」 스위치를 누르면 확인 창이 열리고, [변경하기]를 눌러야 적용됩니다. 끄면 그 연도 버튼만 공개 화면에서 숨겨지고(게시물 · 지정 연도는 그대로), 다시 켜면 바로 보입니다. 새로 추가한 연도는 미노출로 시작하니, 공개할 때 스위치를 켜 주세요.</p>${''}</div>
- <div class="panel"><div class="panel-h"><h2>지원사업 선정 작품·활동</h2></div>${tbl(['구분','제목','예술인','지정 연도',''],sw.map(w=>{const y=wyOf(w.id);return tr([badge(w.kind,w.kind==='활동'?'b-ok':'b-info'),`<b>${w.title}</b>`,A(w.aid).name,`<input class="inp wy-inp${y===null?' is-err':''}" id="wy-${w.id}" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" value="${y===null?'':y}" placeholder="예) 2027" aria-label="${esc(w.title)} 지정 연도 (숫자 4자리)" oninput="this.value=this.value.replace(/\D/g,'').slice(0,4)" onchange="wySet('${w.id}',this)" onkeydown="if(event.key==='Enter'){event.preventDefault();wySet('${w.id}',this)}">${y!==null&&!ys.includes(y)?`<span class="badge b-warn yb-none mt8">연도 버튼 없음</span>`:''}<p class="err" id="wy-${w.id}-err" ${y===null?'':'hidden'}>${y===null?'지정 연도를 입력해 주세요.':''}</p>`,`<button class="btn btn-ghost btn-xs" onclick="wyOff('${w.id}')">선정 해제</button>`])}))}${pager(1)}<p class="tiny muted mt8">지정 연도는 숫자 4자리로 직접 입력합니다(목록에서 고르지 않음). 위 「상단 연도 버튼 필터」에 없는 연도도 지정할 수 있으며, 그런 행에는 「연도 버튼 없음」이 표시되고 「문화예술진흥 지원사업」 화면의 연도별 목록에는 나오지 않습니다. 바꿀 때 확인 창에서 [변경하기]를 눌러야 적용됩니다.</p>${''}</div>
+ <div class="panel"><div class="panel-h"><h2>지원사업 선정 작품·활동</h2></div>${tbl(['구분','제목','예술인','지정 연도',''],sw.map(w=>{const y=wyOf(w.id);return tr([badge(w.kind,w.kind==='활동'?'b-ok':'b-info'),`<b>${w.title}</b>`,A(w.aid).name,`<input class="inp wy-inp${y===null?' is-err':''}" id="wy-${w.id}" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" value="${y===null?'':y}" placeholder="예) 2027" aria-label="${esc(w.title)} 지정 연도 (숫자 4자리)" oninput="this.value=this.value.replace(/\D/g,'').slice(0,4)" onchange="wySet('${w.id}',this)" onkeydown="if(event.key==='Enter'){event.preventDefault();wySet('${w.id}',this)}">${y!==null&&!ys.includes(y)?`<span class="badge b-warn yb-none mt8">연도 버튼 없음</span>`:''}<p class="err" id="wy-${w.id}-err" ${y===null?'':'hidden'}>${y===null?'지정 연도를 입력해 주세요.':''}</p>`,`<button class="btn btn-ghost btn-xs" onclick="wyOff('${w.id}')">연동 해제</button>`])}))}${pager(1)}<p class="tiny muted mt8">지정 연도는 숫자 4자리로 직접 입력합니다(목록에서 고르지 않음). 위 「상단 연도 버튼 필터」에 없는 연도도 지정할 수 있으며, 그런 행에는 「연도 버튼 없음」이 표시되고 「문화예술진흥 지원사업」 화면의 연도별 목록에는 나오지 않습니다. 바꿀 때 확인 창에서 [변경하기]를 눌러야 적용됩니다.</p>${''}</div>
  <div class="panel mt16 alog-p"><div class="panel-h"><h2>처리 이력</h2>${aLock()}</div><div class="b3-scroll alog-sc" tabindex="0" aria-label="처리 이력 목록">${aTbl(YB_LOG.map(r=>aTr([r[0]+(r[0].length===16?':00':''),r[1],A_IP,A_DV,`${esc(r[2])} · ${esc(r[3])} — ${esc(r[4])}`,admNm(r[0])])))}</div>${''}</div>`)};
 function tdGo(e,a){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));LAST_HASH=location.hash;render();setTimeout(()=>{const t=document.getElementById('td-rv');if(t&&t.getBoundingClientRect().top<0)t.scrollIntoView({block:'start'});const f=document.querySelector(`.td-flt a[href="${a.getAttribute('href')}"]`);if(f)f.focus({preventScroll:true})},30)}
 const nowStr=()=>{const d=new Date();const p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}.${p(d.getMonth()+1)}.${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`};
@@ -7827,7 +8062,7 @@ PAGES['B-10']=()=>{if(Q.edit)return b10EdPage(Q.edit);const vw=false;const so=S.
  const flt=`<div class="toolbar b2-flt">${sel(['유형 전체','개인','단체','기관','일반'],'','aria-label="유형"')}${sel(['읍면동 전체',...DONG_NAMES],Q.dong||'읍면동 전체','aria-label="읍면동" onchange="go(this.value===\'읍면동 전체\'?\'B-10\':\'B-10?dong=\'+encodeURIComponent(this.value))"')}${sel(['장애 여부 전체','장애예술인','비장애예술인'],'','aria-label="장애 여부"')}${sel(['등록연도 전체','2026','2025','2024'],'','aria-label="등록연도"')}${sel(['등록상태 전체','유효','갱신 필요','탈퇴'],'','aria-label="등록상태"')}${sel(['활동분야 전체',...Object.keys(FIELDS)],'','aria-label="활동분야"')}${sel(['세부장르 전체',...GENRES],'','aria-label="세부장르"')}${sel(['재단 소식 수신 동의 전체','동의','미동의'],'','aria-label="재단 소식 수신 동의"')}</div>${''}`;
  return adm('B-10','회원 관리·개인정보 열람·다운로드',`<div class="b2-warn">${I('alert')}<div><p><b>개인정보 취급에 주의해 주세요.</b></p><p>목록에는 가린 값만 보입니다. 전체 값은 이름을 눌러 여는 회원 정보 수정 화면(관리자 성명 확인 · 2단계 인증 뒤)에서 1명씩 볼 수 있고, 볼 때마다 열람 기록이 남습니다. 회원·예술인 목록은 내려받기 전에 이메일 인증번호를 확인합니다(2단계 로그인 설정과는 별개입니다).</p></div></div><div class="panel mt16"><div class="panel-h"><h2>회원 목록</h2></div>${tb(`<div class="inpw b2-srch b2-srch-s">${I('search')}<input class="inp" id="b10-q" placeholder="이름·아이디 검색" aria-label="이름·아이디 검색" value="${esc(qq)}" onkeydown="if(event.key==='Enter'){event.preventDefault();b10Q()}"></div><button class="btn btn-pri btn-sm" type="button" onclick="b10Q()">조회</button><button class="btn btn-line btn-sm" type="button" aria-expanded="${fo}" onclick="S.b10F=!S.b10F;render()">세부 검색 <span aria-hidden="true">${fo?'−':'+'}</span></button><span class="grow"></span><button class="btn btn-line btn-sm b2-dl" onclick="b10Dl()">${I('lock')}다운로드 (CSV·Excel·PDF)${I('dl')}</button><div class="seg b2-sort" role="group" aria-label="정렬">${sb('d','최신 가입순')}${sb('n','가나다순')}</div>`)}${fo?flt:''}<p class="tiny muted b10-selp"><span class="sel-n b10-seln" aria-live="polite">선택 0건</span> — 내려받기는 고른 회원만(고르지 않으면 지금 조회 조건 전체). 쪽을 넘기면 선택이 풀립니다.</p>${Q.dong?'':`<p class="b10-cnt"><b>회원 목록 — 총 214건</b></p>`}
  ${qq?`<p class="small mb16 b10-from"><span><b>「${esc(qq)}」</b> 조회 결과 ${rows.length}명${Q.ed?' · 심사 상세에서 [수정]으로 들어왔습니다':''}</span>${Q.ed?`<button type="button" class="btn btn-line btn-xs" onclick="history.back()">← 심사 상세로 돌아가기</button>`:''}<a class="link" href="#/B-10">조회 해제</a></p>`:''}${Q.dong?`<p class="small mb16"><b>${Q.dong}</b> 회원 ${POP.filter(p=>p.dong===Q.dong).length}명 · <a class="link" href="#/B-15">← 통계로 돌아가기</a></p>`:''}${Q.dong?tbl([CKH,'아이디','이름','유형','연락처','주소','읍면동','활동분야','장애','가입일','등록상태'],POP.filter(p=>p.dong===Q.dong).slice(0,10).map((a,i)=>tr([ck(a.name),`id_${1000+i}`,`<b>${a.name}</b>`,a.type,ph(i,'010-'+(3100+i*137)+'-'+(4200+i*211)),ad('군산시 ○○로 '+(12+i*7)),a.dong,a.field||'—',a.dis?'장애':'비장애',a.regDate.replaceAll('-','.'),`<span class="b10-st">${a.status==='유효'?sbadge('등록완료'):badge(a.status,a.status==='탈퇴'?'b2-gray':'b-warn')}</span>`]))):''}${Q.dong?'':tbl([CKH,'번호','아이디','이름','유형','연락처','주소','읍면동','장애','가입일','상태','포트폴리오','작품 수','관리'],rows.map((r,i)=>{const wd=(S.wdDone||{})[r.n];const aw=r.t0==='일반'?null:WORKS.filter(w=>w.aid===r.id.slice(3)).length;const pub=aw==null?0:(i===1?0:1),tot=aw==null?0:1;return tr([ck(r.n),rows.length-i,r.id,wd?`<b>${r.n}</b>`:`<a class="link b10-nm" href="javascript:void 0" onclick="b10EdAsk('${r.id}','${r.n}')" title="회원 정보 수정 열기(관리자 성명 확인 · 2단계 인증)"><b>${r.n}</b></a>`,r.t,ph(i,r.p),ad(r.a),r.dong,r.dis,r.d,`<span class="b10-st">${wd?badge('탈퇴','b2-gray'):(r.st==='—'?badge('이용중','b2-gray'):r.st)}</span>`,`<span class="b10-pf">공개 ${pub} / 전체 ${tot}${pub?`<br><a class="link tiny" href="#/A3-02?id=${r.id.slice(3)}" target="_blank" rel="noopener">공개본 보기</a>`:''}</span>`,aw==null?'—':String(aw),wd?`<span class="tiny muted">${wd} 탈퇴 대행 처리</span>`:`<div class="row b10-mg"><button class="btn btn-line btn-xs b10-ed" type="button" onclick="b10EdAsk('${r.id}','${r.n}')">정보 수정</button>${typeBtn(r.n,r.t0,r.posts)}<button class="btn btn-line btn-xs b10-wd" type="button" onclick="wdAsk('${r.n}','${r.id}')">탈퇴 대행</button></div>`])}))}
- ${pager(Q.dong?Math.max(1,Math.ceil(POP.filter(p=>p.dong===Q.dong).length/10)):22)}<div class="b10-vlog"><h2>열람·다운로드 이력</h2><p class="tiny muted">회원별 개인정보 열람·내려받기 건수와 열람 이력 표(일시·관리자·대상·IP·접속 기기)는 회원 정보 수정 화면(회원 목록에서 이름을 누름) 맨 아래 「이 회원의 열람·다운로드 이력」에 있습니다.<br>이력 행 목록은 조회할 때마다 접속기록이 1건씩 남기 때문에 이 화면에서 자동으로 불러오지 않습니다.</p><p class="tiny muted mt8">데이터 다운로드 시 관리자 성명 입력(필수) — 입력하지 않으면 [다운로드] 버튼이 눌리지 않음 · 성명은 다운로드 이력에 함께 기록 · 이력은 기간 제한 없이 보관, 삭제 불가</p></div>${Q.dong?'':`<div class="panel-h b2-logh mt24"><h2>처리 이력</h2><span class="b2-lockb">${I('lock')}수정·삭제 불가 · 기간 제한 없이 보관</span></div><p class="alog-cnt"><b>처리 이력 — 총 22건, 최근 순(1/3쪽)</b></p><div class="b2-scroll alog-sc" tabindex="0" aria-label="처리 이력 목록">${aTbl(ALOG['B-10'].r.map(r=>aTr(r)))}</div>${pager(3)}<p class="tiny muted mt8">기록 대상: 개인정보 열람 · 회원 정보 수정(바뀐 항목 이름만 — 값은 남기지 않음) · 회원 유형 변경 · 탈퇴 대행 · 내려받기. 처리할 때마다 자동으로 남습니다(최신 순). 화면을 여는 것만으로는 남지 않습니다. 성명은 처리한 관리자가 로그인할 때 입력한 성명입니다.</p>${''}`}${''}${''}${''}${''}</div>`)};
+ ${pager(Q.dong?Math.max(1,Math.ceil(POP.filter(p=>p.dong===Q.dong).length/10)):22)}<div class="b10-vlog"><h2>열람·다운로드 이력</h2><p class="tiny muted">회원별 개인정보 열람·내려받기 건수와 열람 이력 표(일시·관리자·대상·IP·접속 기기)는 회원 정보 수정 화면(회원 목록에서 이름을 누름) 맨 아래 「이 회원의 열람·다운로드 이력」에 있습니다.<br>이력 행 목록은 조회할 때마다 접속기록이 1건씩 남기 때문에 이 화면에서 자동으로 불러오지 않습니다.</p><p class="tiny muted mt8">데이터 다운로드 시 관리자 성명 입력(필수) — 입력하지 않으면 [다운로드] 버튼이 눌리지 않음 · 성명은 다운로드 이력에 함께 기록 · 이력은 기간 제한 없이 보관, 삭제 불가</p></div>${Q.dong?'':`<div class="panel-h b2-logh mt24"><h2>처리 이력</h2><span class="b2-lockb">${I('lock')}수정·삭제 불가 · 기간 제한 없이 보관</span></div><p class="alog-cnt"><b>처리 이력 — 총 22건, 최근 순(1/5쪽)</b></p><div class="b2-scroll alog-sc" tabindex="0" aria-label="처리 이력 목록">${aTbl(ALOG['B-10'].r.slice(0,5).map(r=>aTr(r)))}</div>${pager(5)}<p class="tiny muted mt8">기록 대상: 개인정보 열람 · 회원 정보 수정(바뀐 항목 이름만 — 값은 남기지 않음) · 회원 유형 변경 · 탈퇴 대행 · 내려받기. 처리할 때마다 자동으로 남습니다(최신 순). 화면을 여는 것만으로는 남지 않습니다. 성명은 처리한 관리자가 로그인할 때 입력한 성명입니다.</p>${''}`}${''}${''}${''}${''}</div>`)};
 const B11L=()=>INQ;
 PAGES['B-11']=()=>{const LS=B11L();let si=S.inqSel!=null?S.inqSel:0;if(Q.hl!=null){const h=LS.findIndex(r=>r[2]===Q.hl||String(LS.indexOf(r))===Q.hl);if(h>=0)si=h}if(!LS[si])si=0;S.inqSel=si;const r=LS[si],x=r[5],u=x.u||{};const done=r[4]==='답변완료';const fo=!!S.b11F;
  const stb=t=>t==='접수'?badge('접수','b2-rcv'):sbadge(t);const dt=q=>q[2]==='스크랩 목록을 엑셀로 받을 수 있나요?'?'10.02':q[3];
@@ -8261,7 +8496,7 @@ const ACT=[
   [/^수정$/,/^B-18/,el=>{const c=el.closest('tr').cells[1];if(c.querySelector('.ie'))return;const b=c.querySelector('b');b.hidden=true;inlineEdit(c,{value:b.innerText.trim(),label:'이름 수정',onCancel:()=>b.hidden=false,onSave:v=>{c.innerHTML=`<b>${esc(v)}</b> <span class="badge b-warn">수정됨</span>`;toast('수정했습니다 · 변경 이력에 기록되었습니다')}})}],
  [/^분야 추가$/,null,el=>rowAdd(el,'활동분야 이름','',(v,n)=>[`<span class="row">${I('drag')}${n}</span>`,`<b>${esc(v)}</b>`,'—',{v:'0명',c:'num'},'<div class="row" style="gap:4px"><button class="btn btn-line btn-xs">수정</button><button class="btn btn-ghost btn-xs">삭제</button></div>'],'활동분야를 추가했습니다')],
  [/^삭제$/,/^B-18/,el=>{const n=parseInt(el.closest('tr').cells[3]?.innerText)||0;if(n>0){alert('사용 중인 분류는 삭제할 수 없습니다. ('+n+'명 사용 중)');return}rmRow(el,'이 분류를 삭제하시겠습니까?','삭제했습니다')}],
- [/^(삭제|선정 해제)$/,/^B-(07|08|09|21)/,el=>rmRow(el,`‘${(el.closest('tr').cells[CUR==='B-07'?3:1]?.innerText||'').trim()}’ 항목을 ${lab(el)}하시겠습니까?`,`${lab(el)} 처리했습니다 · 변경 이력에 기록되었습니다`)],
+ [/^(삭제|선정 해제|연동 해제)$/,/^B-(07|08|09|21)/,el=>rmRow(el,`‘${(el.closest('tr').cells[CUR==='B-07'?3:1]?.innerText||'').trim()}’ 항목을 ${lab(el)}하시겠습니까?`,`${lab(el)} 처리했습니다 · 변경 이력에 기록되었습니다`)],
  [/^삭제$/,/^(M-20)/,el=>rmRow(el,'삭제하시겠습니까?','삭제했습니다')],
  [/^재발송(하기)?$/,null,el=>{const tr=el.closest('tr');tr.cells[4].innerHTML=sbadge('발송완료');el.remove();toast('메일을 다시 보냈습니다')}],
  [/^회원 선택$/,null,()=>memberModal()],
