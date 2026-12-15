@@ -5894,6 +5894,7 @@ html[data-page="H-01"][data-hc="1"] .hc-full .hc-band::after{content:none}
  html[data-page="H-01"]:not([data-fs="1"]):not([data-fs="2"]) .hc-full .reco{margin-top:19px;padding-left:20px}
  html[data-page="H-01"]:not([data-fs="1"]):not([data-fs="2"]) .hc-full .hc-copy{flex:0 1 502px;margin:0 -63px 0 auto;padding-top:9px;padding-bottom:5px;gap:28px}
 }
+.pt-hnote{color:#8F9AB0;font-size:11px;margin-top:6px}.pt-hnote kbd{font:inherit;font-weight:700;color:#fff;background:rgba(255,255,255,.14);border-radius:4px;padding:0 5px}
 .pt-date{font-size:12px;color:#C9D2E3;padding:8px 10px;margin:-4px 0 10px;border-radius:8px;background:rgba(255,255,255,.08)}.pt-date b{color:#fff}.pt-date a{color:#9FD3FF;text-decoration:underline}.pt-ver{margin-left:6px;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.14);font-size:11px;white-space:nowrap}
 </style>
 </head>
@@ -8041,6 +8042,7 @@ function renderPT(){
    ${fbBox()}
    <h4>보기 권한 (로그인 상태)</h4><div class="pt-seg">${L(Object.keys(ROLES),r=>`<button class="${S.role===r?'on':''}" onclick="setRole('${r}')">${ROLES[r]}</button>`)}</div>
    <h4>시나리오</h4><div class="pt-seg"><button class="${S.maint?'on':''}" onclick="S.maint=!S.maint;render()">점검 띠배너</button><button onclick="popReset()">팝업 다시 보기</button><button onclick="go('C-14')">자동 로그아웃 알림</button><button onclick="__memo.open()">제작참고 메모(비공개)</button></div>
+   <h4>도구 잠시 숨기기</h4><div class="pt-seg"><button onclick="ptHide(10)">10초</button><button onclick="ptHide(60)">1분</button><button onclick="ptHide(300)">5분</button></div><p class="pt-hnote">정한 시간이 지나면 도구가 자동으로 다시 나타납니다.<br>단축키 <kbd>${PT_KEY}</kbd> : 바로 10초 숨기기</p>
    <h4>화면 목록 (총 ${FLAT.length}개)</h4><div class="pt-list">${L(SCREENS,([g,list])=>`<details ${list.some(x=>x[0]===CUR)?'open':''}><summary>${g} (${list.length})</summary>${L(list,([id,n,m])=>`<a href="#/${id}" class="${id===CUR?'on':''}"><span>${id}</span><span>${n}</span>${m?'<em>모달</em>':''}</a>`)}</details>`)}</div>
    <p style="color:#8F9AB0;font-size:11px;margin-top:12px">※ 프로토타입 확인용 도구로, 실제 서비스에는 포함되지 않습니다. 모든 인명·작품·수치는 더미 데이터입니다.${S.ptPos?' <button class="pt-reset" onclick="ptResetPos()">도구 위치 처음으로</button>':''}</p></div>`:''}
    <button class="pt-btn" onclick="ptTog()" title="누르면 펼치고, 끌어서 옮길 수 있습니다" aria-expanded="${S.ptOpen}"><span class="pt-grip" aria-hidden="true">⠿</span><span class="id">${s.id}</span>${s.name.length>16?s.name.slice(0,16)+'…':s.name} · ${ROLES[S.role]} <span class="pt-ver">12.11 수정본</span> ${S.ptOpen?'▼':'▲'}</button>`;
@@ -8074,6 +8076,16 @@ function ptPlace(){
   addEventListener('pointerup',end);addEventListener('pointercancel',end);
   addEventListener('resize',()=>ptPlace());
 })();
+/* ---------- 프로토타입 도구: 잠시 숨기기 (정한 시간이 지나면 반드시 다시 보임) ---------- */
+let PT_HIDE=0,PT_HT=null;
+function ptShow(){clearTimeout(PT_HT);PT_HT=null;PT_HIDE=0;const pt=document.getElementById('pt');if(pt){pt.style.display='';ptPlace()}}
+function ptHide(sec){S.ptOpen=false;renderPT();PT_HIDE=Date.now()+sec*1000;document.getElementById('pt').style.display='none';clearTimeout(PT_HT);PT_HT=setTimeout(ptShow,sec*1000)}
+setInterval(()=>{if(PT_HIDE&&Date.now()>=PT_HIDE)ptShow()},1000);
+addEventListener('visibilitychange',()=>{if(PT_HIDE&&Date.now()>=PT_HIDE)ptShow()});
+addEventListener('focus',()=>{if(PT_HIDE&&Date.now()>=PT_HIDE)ptShow()});
+/* 단축키 Alt+H (맥 Option+H): 바로 10초 숨기기 — 맥 Option+H는 글자가 ˙로 바뀌므로 키 위치(code)로 판별 */
+const PT_KEY=/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)?'Option+H':'Alt+H';
+addEventListener('keydown',e=>{if(e.isComposing||!e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.code!=='KeyH')return;e.preventDefault();ptHide(10)},true);
 /* ---------- 프로토타입 도구: 제작 의견함 ---------- */
 S.fbOpen=store.get('fbOpen',true);S.fbDraft=store.get('fbDraft','');S.fbEdit=null;
 const fbList=()=>{const a=store.get('fbList',[]);return Array.isArray(a)?a:[]};
