@@ -7512,6 +7512,51 @@ html[data-page="M-04"] .m4-card .f-l{height:22px}
 html[data-page="M-04"] .m4-card .m4-fc{line-height:20px}}
 html[data-page="M-04"] .m4-card .m4-dsc p:last-child{flex:none}
 @media print, (min-width:1101px){html[data-page="M-04"] .m4-card .f-l .req{margin:0}}
+/* M-05 카드 버튼: 1440보다 넓을 때도 카드 오른쪽에서 같은 거리(Figma 1440 기준) */
+@media (min-width:1441px){html[data-page="M-05"] .m05-card{grid-template-columns:140px calc(100% - 140px - 272px - 48px - 33px) 272px}}
+/* M-03 상태 배지 · 버튼 — Figma 확정본(M-03 5050:27196) */
+@media print, (min-width:1101px){
+html[data-page="M-03"] .rs2-st .rs2-dash{display:inline-block;width:69px;text-align:center;flex:none}
+html[data-page="M-03"] .rs2-st .badge{min-width:69px;justify-content:center;text-align:center}
+html[data-page="M-03"] .rs2-st .badge.b-info:last-child:not(:nth-child(2)){min-width:146px}
+html[data-page="M-03"] .rs2-ac .rs-acts{gap:8px}
+html[data-page="M-03"] .rs2-ac .btn{width:74px;min-width:74px;padding:0;justify-content:center}
+html[data-page="M-03"] .rs2-ac .btn.rs2-w{width:155px;min-width:155px}}
+@media print, (min-width:1101px){html[data-page="M-03"] .rs2-ac .rs-acts .btn{flex:none}}
+@media print, (min-width:1101px){html[data-page="M-03"] .rs2-ac .rs-acts .btn{font-size:14px}}
+/* M-03 768 — Figma 5050:45165 */
+@media screen and (min-width:768px) and (max-width:1100px){
+html[data-page="M-03"] .rs2-st .rs2-dash{display:inline-block;width:69px;text-align:center;flex:none}
+html[data-page="M-03"] .rs2-st{column-gap:8px}
+html[data-page="M-03"] .rs2-st .badge{min-width:69px;justify-content:center}
+html[data-page="M-03"] .rs2-st .badge.b-info:last-child:not(:nth-child(2)){min-width:146px}
+html[data-page="M-03"] .rs2-ac .rs-acts{gap:6px}
+html[data-page="M-03"] .rs2-ac .rs-acts .btn{flex:none;height:28px;min-height:28px;padding:0;justify-content:center;font-size:13px;width:79px;min-width:79px}
+html[data-page="M-03"] .rs2-ac .rs-acts .btn+.btn{width:57px;min-width:57px}
+html[data-page="M-03"] .rs2-ac .rs-acts .btn.rs2-w{width:79px;min-width:79px}}
+/* M-03 360 — Figma 5050:44348 */
+@media screen and (max-width:767px){
+html[data-page="M-03"] .rs2-st{column-gap:6px}
+html[data-page="M-03"] .rs2-st .badge{min-width:0}
+html[data-page="M-03"] .rs2-ma .rs-acts{gap:23px}
+html[data-page="M-03"] .rs2-ma .rs-acts .btn{flex:none;height:28px;min-height:28px;padding:0;justify-content:center;font-size:13px;width:57px;min-width:57px}
+html[data-page="M-03"] .rs2-ma .rs-acts .btn+.btn{width:35px;min-width:35px}}
+/* M-05 표 — Figma 5050:25900 · 5596:116664 · 5596:117276 */
+html[data-page="M-05"] main table .badge{min-width:69px;justify-content:center}
+html[data-page="M-05"] main table .btn.btn-xs{width:78px;min-width:78px;height:32px;min-height:32px;padding:0;justify-content:center}
+@media print, (min-width:1101px){
+html[data-page="M-05"] main table{table-layout:fixed}
+html[data-page="M-05"] main table th:nth-child(1){width:120px}html[data-page="M-05"] main table th:nth-child(2){width:90px}
+html[data-page="M-05"] main table th:nth-child(3){width:90px}html[data-page="M-05"] main table th:nth-child(4){width:120px}
+html[data-page="M-05"] main table th:nth-child(5){width:120px}html[data-page="M-05"] main table th:nth-child(6){width:130px}
+html[data-page="M-05"] main table th:nth-child(7){width:170px}html[data-page="M-05"] main table th:nth-child(8){width:152px}}
+@media screen and (max-width:1100px){html[data-page="M-05"] .m05-acts .btn{font-size:14px}}
+html[data-page="M-05"] main .tbl td>.badge{min-width:69px!important}
+html[data-page="M-05"] main .tbl td .btn.btn-xs{min-height:32px!important;height:32px;width:78px;padding:0}
+@media screen and (min-width:768px) and (max-width:1100px){html[data-page="M-05"] main .tbl tbody td[data-label]:not([data-label=""]){gap:16px}}
+@media screen and (max-width:767px){html[data-page="M-03"] #app .rs2-st{column-gap:6px}}
+@media screen and (min-width:768px) and (max-width:1100px){html[data-page="M-05"] main .tbl tbody td[data-label]:not([data-label=""]){gap:16px!important}}
+@media screen and (max-width:767px){html[data-page="M-03"] #app .rs2-st .rs2-dash{display:inline-block;width:14px;text-align:center;flex:none}}
 .pt-date{font-size:12px;color:#C9D2E3;padding:8px 10px;margin:-4px 0 10px;border-radius:8px;background:rgba(255,255,255,.08)}.pt-date b{color:#fff}.pt-date a{color:#9FD3FF;text-decoration:underline}.pt-ver{margin-left:6px;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.14);font-size:11px;white-space:nowrap}
 </style>
 </head>
