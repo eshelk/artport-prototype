@@ -8233,7 +8233,7 @@ function rsSort(sec,k){S.rsSort=S.rsSort||{};S.rsSort[sec]=k;S.rsPg=S.rsPg||{};S
 function rsPage(sec,p){S.rsPg=S.rsPg||{};S.rsPg[sec]=p;render();const h=document.getElementById('rs-'+sec);if(h)h.scrollIntoView({block:'start'})}
 addEventListener('resize',()=>{if(CUR!=='M-03')return;const b=rsPer();if(b!==S.rsPerB){S.rsPerB=b;render()}});
 const rsMd=x=>x.md||(x.d+' '+x.tm);const rsC=k=>k==='—'?'신규':k;
-const rsKind=k=>k==='—'?'<span class="rs2-dash" aria-label="신규 등록">—</span>':badge(k,k==='수정본'?'b-info':'b-pf');
+const rsKind=k=>k==='—'?'<span class="rs2-dash" aria-label="신규 등록">—</span>':badge(k==='추가 등록'?'추가등록':k,k==='수정본'?'b-info':'b-pf');
 const rsBtns=(st,href,ex,fix)=>{const acts=st==='심사대기'?`<button class="btn btn-line btn-xs" onclick="fgDlg('cancel')">신청취소</button><button class="btn btn-line btn-xs">수정</button>`:st==='심사중'?`<button class="btn btn-line btn-xs rs2-w" onclick="fgDlg('cancel')">신청취소</button>`:st==='보완요청'?`<a class="btn btn-dark btn-xs rs2-w" href="${fix||'#/M-04'}">보완하기</a>`:st==='신청취소'?`<a class="btn btn-line btn-xs rs2-w" href="#/M-20">임시저장에서 다시 제출</a>`:st==='등록완료'?`<a class="btn btn-line btn-xs rs2-w" href="${href}">${I('ext')} 공개 보기</a>`:'';return `<div class="rs-acts">${acts}</div>${ex&&st==='심사대기'?`<span class="rs-note">${I('info')}승인 전까지 기존 정보 유지</span>`:''}`};
 PAGES['M-03']=()=>{const f=S.rsF||'전체';S.rsSort=S.rsSort||{};S.rsPg=S.rsPg||{};S.rsPerB=rsPer();const per=S.rsPerB;const ws=rsWorks();
  const pfD=['2026.09.24','2026.10.08','2026.10.15'];
