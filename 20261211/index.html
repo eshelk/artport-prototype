@@ -7310,8 +7310,7 @@ html[data-page="B-23"] #app .tpl-bar .btn:nth-of-type(4){width:57px}
 /* 공통 머리·꼬리 Figma 맞춤(12.16) */
 .util-in button{min-width:43px}
 .util-in button:last-child{min-width:54px}
-nav.gnb>.gnb-item>a{font-weight:400}
-nav.gnb>.gnb-item>a.on{font-weight:700}
+nav.gnb>.gnb-item>a,nav.gnb>.gnb-item>a.on{font-weight:var(--c-header-menu-weight)}
 nav.gnb>.gnb-item:nth-child(1)>a,nav.gnb>.gnb-item:nth-child(2)>a{min-width:98px}
 nav.gnb>.gnb-item:nth-child(3)>a,nav.gnb>.gnb-item:nth-child(4)>a{min-width:83px}
 nav.gnb>.gnb-item:nth-child(5)>a{min-width:181px}
@@ -7485,7 +7484,7 @@ html:is([data-page="A3-03"],[data-page="A3-04"]) .pf-all .link{text-decoration: 
 :is(html[data-page="M-15"], html:is([data-page="A3-03"],[data-page="A3-04"]), html[data-page="M-01"]) .card .nm-row .sup-seal.inl{margin-left: 0px;}
 @media (min-width: 1200px){html:is([data-page="A3-03"],[data-page="A3-04"]) .card .nm-row{margin-top: 0px;}}
 @media (min-width:1200px){html:not([data-page^="B-"]) .pager{gap:var(--c-pager-gap);min-height:48px;align-items:center}html:not([data-page^="B-"]) .pager>*{width:var(--c-pager-size);min-width:var(--c-pager-size);height:var(--c-pager-size);min-height:var(--c-pager-size);padding:0;justify-content:center}}
-html:root{--c-header-active-bar:4px;--c-header-menu-weight:400;--c-header-menu-weight-active:700;--c-pager-size:40px;--c-pager-gap:18px;--c-pager-size-admin:34px;--c-pager-gap-admin:7px}
+html:root{--c-header-active-bar:4px;--c-header-menu-weight:700;--c-pager-size:40px;--c-pager-gap:18px;--c-pager-size-admin:34px;--c-pager-gap-admin:7px}
 html[data-page="M-01"] .ms-empty.ms-init>.btn{display:none}
 .pt-date{font-size:12px;color:#C9D2E3;padding:8px 10px;margin:-4px 0 10px;border-radius:8px;background:rgba(255,255,255,.08)}.pt-date b{color:#fff}.pt-date a{color:#9FD3FF;text-decoration:underline}.pt-ver{margin-left:6px;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.14);font-size:11px;white-space:nowrap}
 </style>
