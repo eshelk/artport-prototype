@@ -3760,7 +3760,7 @@ html[data-page="A4-01"] .tbl+.pager,html[data-page="A4-01"] .tblw+.pager{margin-
 html[data-page="A4-02"] .a402-h{border-top:2px solid #26292B;border-bottom:1px solid #26292B;padding:25px 4px 23px}
 html[data-page="A4-02"] .a402-h h1{font-size:24px;line-height:39px;font-weight:700;margin:0;color:#26292B}
 html[data-page="A4-02"] .a402-h p{font-size:16px;line-height:26px;color:#727171;margin:9px 0 0}
-html[data-page="A4-02"] .a402-b{padding:31px 4px 0;min-height:257px;color:#595656;font-size:18px;line-height:29px}
+html[data-page="A4-02"] .a402-b{padding:31px 4px 0;min-height:257px;color:#595656;font-size:.889rem;line-height:1.625} /* 공지 상세 본문 = 편집기 기본 크기(토큰 component.editor.size-default 16) — 쓴 크기 그대로 보이게, 글자 크게 · 아주 크게에서 같이 커짐 */
 html[data-page="A4-02"] .a402-b p{max-width:880px;margin:0}html[data-page="A4-02"] .a402-b p+p{margin-top:16px}
 html[data-page="A4-02"] .a402-f{background:#F8F9F9;border-radius:16px;padding:18px 20px;font-size:16px;line-height:26px}
 html[data-page="A4-02"] .a402-f p{margin:9px 0 0;display:flex;align-items:center;gap:4px}
@@ -5989,7 +5989,7 @@ html[data-hc="1"] .wd-main dt{background:#000}
 .c09-pre-b{margin-left:8px;vertical-align:middle}
 .c09-ver{margin:6px 0 0;font-size:.833rem;color:var(--ink-2)}
 .c09-pre{margin:4px 0 16px;font-size:.833rem;color:var(--warn);font-weight:700}
-html:not([data-fs="1"]):not([data-fs="2"]) :is(.a403-pv,.a402) :is(span[style*="font-size:12px"],span[style*="font-size: 12px"]){font-size:14px!important}
+/* 공지 편집기 [크기] — 디자인기준 토큰 component.editor.size-*(rem): 글자 크게 · 아주 크게에서 같이 커짐, 「12」는 보통 14 · 크게부터 12 단계 */ :is(.a403-pv,.a402) :is(span[style*="font-size:12px"],span[style*="font-size: 12px"]){font-size:.778rem!important} :is(.a403-pv,.a402) :is(span[style*="font-size:14px"],span[style*="font-size: 14px"]){font-size:.778rem!important} :is(.a403-pv,.a402) :is(span[style*="font-size:16px"],span[style*="font-size: 16px"]){font-size:.889rem!important} :is(.a403-pv,.a402) :is(span[style*="font-size:18px"],span[style*="font-size: 18px"]){font-size:1rem!important} :is(.a403-pv,.a402) :is(span[style*="font-size:20px"],span[style*="font-size: 20px"]){font-size:1.111rem!important} :is(.a403-pv,.a402) :is(span[style*="font-size:24px"],span[style*="font-size: 24px"]){font-size:1.333rem!important} :is(.a403-pv,.a402) :is(span[style*="font-size:28px"],span[style*="font-size: 28px"]){font-size:1.556rem!important} :is(.a403-pv,.a402) :is(span[style*="font-size:32px"],span[style*="font-size: 32px"]){font-size:1.778rem!important} html:is([data-fs="1"],[data-fs="2"]) :is(.a403-pv,.a402) :is(span[style*="font-size:12px"],span[style*="font-size: 12px"]){font-size:.667rem!important}
 .a403-xp{flex-wrap:wrap}
 .rs-ord{margin-left:4px;font-size:.778rem;color:var(--ink-2);white-space:nowrap}
 .wk-rev{display:flex;align-items:center;gap:6px;margin:10px 0 0;padding:10px 12px;border-radius:var(--r);background:var(--paper);font-size:.833rem;color:var(--ink-2)}
@@ -7259,6 +7259,8 @@ html[data-page="B-23"] #app .tblw:has(.tpl-ord) .tbl td:nth-child(2) .lock{margi
 .tplv-logo .ph svg{width:16px!important;height:16px!important}
 .tplv-lh{display:block;margin-bottom:2px;color:var(--ink-1,#26292B)}
 .tplv-note{grid-column:1/-1;margin:0}
+/* 고대비 버튼형 탭 — 디자인기준 토큰 tab-button 고대비: 검정 바탕 · #E6E6E6 테두리 · 흰 글자, 선택한 탭 노랑 바탕 · 검정 글자 */ html[data-hc="1"] .crumbbar.has-tabs .fg-ctabs.fg-ctabs a:not(.on){background:#000!important;border-color:#E6E6E6!important;color:#FFF!important} html[data-hc="1"] .crumbbar.has-tabs .fg-ctabs.fg-ctabs a.on{background:#FFE14D!important;border-color:#FFE14D!important;color:#000!important} html[data-hc="1"] .crumbbar.has-tabs .fg-ctabs.fg-ctabs a:not(.on):hover{border-color:#FFE14D!important}
+/* 공지 편집기 기본 크기 — 토큰 component.editor.size-default(16, rem): 글자 크게 · 아주 크게에서 같이 커짐 */ html[data-page="A4-03"] .a403-pv.a403-pv{font-size:.889rem}
 .pt-date{font-size:12px;color:#C9D2E3;padding:8px 10px;margin:-4px 0 10px;border-radius:8px;background:rgba(255,255,255,.08)}.pt-date b{color:#fff}.pt-date a{color:#9FD3FF;text-decoration:underline}.pt-ver{margin-left:6px;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.14);font-size:11px;white-space:nowrap}
 </style>
 </head>
