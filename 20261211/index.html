@@ -7248,6 +7248,17 @@ html[data-page="B-07"] #app .b07-tabs ~ .b07-cnt + .tblw tbody td:nth-child(5) b
 html[data-page="B-23"] #app .tblw:has(.tpl-ord) .tbl th:nth-child(1){width:118px!important}html[data-page="B-23"] #app .tblw:has(.tpl-ord) .tbl th:nth-child(2){width:164px!important}html[data-page="B-23"] #app .tblw:has(.tpl-ord) .tbl th:nth-child(3){width:92px!important}html[data-page="B-23"] #app .tblw:has(.tpl-ord) .tbl th:nth-child(4){width:136px!important}html[data-page="B-23"] #app .tblw:has(.tpl-ord) .tbl th:nth-child(5){width:60px!important}html[data-page="B-23"] #app .tblw:has(.tpl-ord) .tbl th:nth-child(6){width:89px!important}
 html[data-page="B-23"] #app .tblw:has(.tpl-ord) .tbl td:nth-child(2){padding-right:0!important;overflow:visible!important;text-overflow:clip!important;white-space:nowrap}
 html[data-page="B-23"] #app .tblw:has(.tpl-ord) .tbl td:nth-child(2) .lock{margin-left:4px}
+.pf-logo{margin-top:10px;width:64px}
+.pf-logo .ph{aspect-ratio:1/1!important;border-radius:8px;font-size:11px}
+.pf-logo .ph svg{width:20px!important;height:20px!important}
+.pf-nick{margin:-4px 0 0;font-size:.889rem;color:var(--ink-2)}
+.pf-prog{margin-top:28px}
+.pf-pl{margin:0;padding-left:18px;line-height:1.8}
+.tplv-logo{width:48px}
+.tplv-logo .ph{aspect-ratio:1/1;border-radius:6px}
+.tplv-logo .ph svg{width:16px!important;height:16px!important}
+.tplv-lh{display:block;margin-bottom:2px;color:var(--ink-1,#26292B)}
+.tplv-note{grid-column:1/-1;margin:0}
 .pt-date{font-size:12px;color:#C9D2E3;padding:8px 10px;margin:-4px 0 10px;border-radius:8px;background:rgba(255,255,255,.08)}.pt-date b{color:#fff}.pt-date a{color:#9FD3FF;text-decoration:underline}.pt-ver{margin-left:6px;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.14);font-size:11px;white-space:nowrap}
 </style>
 </head>
@@ -7291,9 +7302,9 @@ const ARTISTS=[
  {id:'a1',name:'한바다',type:'개인',field:'시각',genre:'회화',dong:'월명동',line:'바다와 원도심의 빛을 기록하는 회화 작가',tags:['#시각','#바다','#원도심'],t:1},
  {id:'a2',name:'윤서림',type:'개인',field:'문학',genre:'시',dong:'나운2동',line:'항구의 언어로 일상을 짓는 시인',tags:['#문학','#바다'],t:0},
  {id:'a3',name:'정하람',type:'개인',field:'공연',genre:'국악',dong:'임피면',line:'들녘의 소리를 잇는 가야금 연주자',tags:['#공연','#전통'],t:3,dis:true},
- {id:'a4',name:'극단 물결',type:'단체',field:'공연',genre:'연극',dong:'월명동',line:'근대 군산의 이야기를 무대에 올리는 극단',tags:['#공연','#예술단체','#근대문화'],t:4,founded:'2011.03'},
+ {id:'a4',name:'극단 물결',type:'단체',field:'공연',genre:'연극',dong:'월명동',line:'근대 군산의 이야기를 무대에 올리는 극단',tags:['#공연','#예술단체','#근대문화'],t:4,founded:'2011.03',logo:true,nick:'물결'},
  {id:'a5',name:'오세린',type:'개인',field:'시각',genre:'사진',dong:'해신동',line:'포구의 사람들을 담는 다큐멘터리 사진가',tags:['#시각','#바다'],t:5},
- {id:'a6',name:'바닷길예술교육센터',type:'기관',field:'문화예술교육',genre:'다원예술',dong:'신풍동',line:'아이부터 어르신까지, 생활 속 예술교육 기관',tags:['#문화예술교육','#어린이'],t:1},
+ {id:'a6',name:'바닷길예술교육센터',type:'기관',field:'문화예술교육',genre:'다원예술',dong:'신풍동',line:'아이부터 어르신까지, 생활 속 예술교육 기관',tags:['#문화예술교육','#어린이'],t:1,logo:true,hours:'화~일 10:00~18:00 (월 휴관)',prog:['가족 예술놀이 「바닷길 아틀리에」','어르신 생활예술 교실']},
  {id:'a7',name:'김도윤',type:'개인',field:'공연',genre:'무용',dong:'수송동',line:'몸의 기억을 탐구하는 현대무용가',tags:['#공연','#창작'],t:2},
  {id:'a8',name:'백지안',type:'개인',field:'다원예술',genre:'미디어융합',dong:'중앙동',line:'빛과 소리로 공간을 다시 쓰는 미디어 작가',tags:['#다원예술','#청년예술'],t:3},
  {id:'a9',name:'앙상블 소리결',type:'단체',field:'공연',genre:'음악',dong:'나운3동',line:'시민 곁의 실내악을 연주하는 앙상블',tags:['#공연','#예술단체'],t:4},
@@ -7702,9 +7713,10 @@ const PF_TXT={intro:'군산 원도심과 바다의 풍경을 오래 바라보며
  edu:[['2012','○○대학교 서양화과 졸업'],['2023','군산 문화예술 레지던시 입주작가']],award:[['2024','전북미술대전 특선 · 회화']],sup:[['2025','군산문화관광재단 지역 예술인 창작지원'],['2020','군산문화관광재단 원도심 레지던시']]};
 function portfolioBody(a,preview){const works=WORKS.filter(w=>w.aid===a.id&&(!w.priv||isAdmin()));const wk=works.filter(w=>w.kind==='작품'),ac=works.filter(w=>w.kind==='활동');const typ=a.type==='개인'?'개인 예술인':a.type==='단체'?'예술단체':'문화예술기관';const id=preview?'pv':'pf';const yr=([y,t])=>`<li><b>${y}</b><span>${t}</span></li>`;
  return `<section class="pf-card" aria-label="예술인 정보">
- <div class="pf-img">${PH(a.t,'대표 이미지')}</div>
+ <div class="pf-img">${PH(a.t,'대표 이미지')}${a.logo&&a.type!=='개인'?`<div class="pf-logo">${PH(0,'로고')}</div>`:''}</div>
  <div class="pf-main">
   <div class="pf-nm"><h1 class="pf-name">${a.name}</h1>${badge(typ,'b-dark')}<span class="badge b-info">${a.field} · ${a.genre}</span>${a.priv?badge('비공개','b-bad'):''}</div>
+  ${a.nick?`<p class="pf-nick">활동명 · ${a.nick}</p>`:''}
   <p class="pf-line">${a.line}</p>
   <div class="pf-major"><h2>주요 활동</h2><ul class="yr">${L(PF_TXT.major,yr)}</ul></div>
   <div class="tags">${L(a.tags,t=>`<a class="tag" href="#/C-10?q=${encodeURIComponent(t)}">${t}</a>`)}</div>
@@ -7713,6 +7725,7 @@ function portfolioBody(a,preview){const works=WORKS.filter(w=>w.aid===a.id&&(!w.
  <div class="pf-info">
   <dl><dt>${I('map')}활동지역</dt><dd>${preview?`<span class="lk-tx">${a.dong}</span>`:`<a class="link lk" href="#/A3-05?dong=${encodeURIComponent(a.dong)}">${a.dong} 예술지도 ›</a>`}</dd>
   ${a.type==='단체'?`<dt>${I('cal')}설립일</dt><dd>${a.founded||'2015.05'}</dd>`:''}
+  ${a.type==='기관'&&a.hours?`<dt>${I('clock')}운영시간</dt><dd>${a.hours}</dd>`:''}
   <dt>${I('grid')}세부장르</dt><dd><a class="link lk" href="#/C-10?q=${encodeURIComponent(a.genre)}">${a.genre}</a></dd>
   <dt>${I('link')}홈페이지</dt><dd><a class="link lk">www.hanbada.kr</a></dd>
   <dt>${I('share')}SNS</dt><dd><a class="link lk">instagram.com/bada</a></dd>
@@ -7725,6 +7738,7 @@ function portfolioBody(a,preview){const works=WORKS.filter(w=>w.aid===a.id&&(!w.
  <div class="pf-tabs" role="tablist" aria-label="포트폴리오 내용">${L([['소개',''],['작품·활동',works.length]],([t,n],i)=>`<button type="button" role="tab" class="${i===0?'on':''}" aria-selected="${i===0}" onclick="pfTab(${i},this,'${id}')">${t}${n!==''?` <span>${n}</span>`:''}</button>`)}</div>
  <div id="${id}0" class="pf-pane">
   <section><h3 class="pf-h">상세 소개</h3><p class="pf-txt">${PF_TXT.intro}</p></section>
+  ${a.type==='기관'&&a.prog?`<section class="pf-prog"><h3 class="pf-h">대표 프로그램</h3><ul class="pf-pl">${L(a.prog,x=>`<li>${x}</li>`)}</ul></section>`:''}
   <div class="pf-hist"><section class="pf-box"><h3 class="pf-h">전시·공연·활동</h3><ul class="yr">${L(PF_TXT.hist,yr)}</ul></section>
   <div class="pf-col"><section class="pf-box"><h3 class="pf-h">학력·경력</h3><ul class="yr">${L(PF_TXT.edu,yr)}</ul></section><section class="pf-box"><h3 class="pf-h">수상내역</h3><ul class="yr">${L(PF_TXT.award,yr)}</ul></section></div></div>
   <section class="pf-sel"><h3>지원사업 선정</h3><ul class="yr">${L(PF_TXT.sup,yr)}</ul></section>
@@ -9290,8 +9304,8 @@ const TPL_T=['예술인 포트폴리오','작품','활동'];
 const TPL_ITEMS=[[['대표 이미지','이미지','1024 × 1024',1],['로고','이미지','300 × 300',0],['이름','제목','—',1],['회원 유형','배지','—',0,1],['활동분야·세부장르','배지','—',1,1],['예명 및 활동명','텍스트','—',0],['한 줄 소개','텍스트','—',1],['주요 활동 3건','목록','—',0,1],['해시태그','태그','—',0,1],['활동지역(읍면동)','텍스트','—',0],['설립일(예술단체)','텍스트','—',0],['운영시간','텍스트','—',0],['홈페이지·SNS·기타 링크','목록','—',0,1],['장애예술인 여부','텍스트','—',0,1],['상세 소개','본문','—',0],['대표 프로그램','목록','—',0,1],['활동이력','목록','—',0,1],['작품·활동','목록','—',0]],
  [['대표 이미지','이미지','1200 × 900',1],['작품명','제목','—',1],['분야·세부장르','태그','—',1],['제작 연도','텍스트','—',0],['한 줄 소개','텍스트','—',0],['해시태그','태그','—',0],['작품 개요','본문','—',0],['기법·규격·소재','표','—',0],['관련자료','목록','—',0]],
  [['대표 이미지','이미지','1200 × 900',1],['활동명','제목','—',1],['활동유형','배지','—',1],['기간·장소','텍스트','—',1],['한 줄 소개','텍스트','—',0],['해시태그','태그','—',0],['주최·주관','텍스트','—',0],['관람 대상·관람료','표','—',0],['활동 개요','본문','—',0]]];
-const TPL_V={'로고':'로고','회원 유형':'개인','예명 및 활동명':'활동명 · 바다','운영시간':'운영시간 · 평일 10:00 ~ 18:00','홈페이지·SNS·기타 링크':['instagram.com/hanbada'],'대표 프로그램':['월명동 드로잉 산책'],'작품·활동':['월명의 오후','월명동 드로잉 산책'],'이름':'한바다','작품명':'월명의 오후','활동명':'월명동 드로잉 산책','주요 활동 3건':['2026 개인전 〈월명의 오후〉','2025 군산 원도심 아트프로젝트','2024 전북 청년작가 선정전'],'한 줄 소개':'바다와 원도심의 빛을 기록하는 회화 작가','활동분야·세부장르':['시각','회화'],'분야·세부장르':['시각','회화'],'해시태그':['#시각','#바다','#원도심'],'활동지역(읍면동)':'활동지역 · 월명동','설립일(예술단체)':'설립일 · 2011.03','장애예술인 여부':'장애예술인','상세 소개':'군산 원도심과 바다의 풍경을 오래 바라보며 그 안의 시간과 빛을 화면에 옮기고 있습니다.','활동이력':[['2026','개인전 〈월명의 오후〉'],['2024','전북미술대전 특선']],'제작 연도':'2026','작품 개요':'원도심 골목에 내려앉은 오후의 빛을 담은 연작입니다.','기법·규격·소재':[['기법','캔버스에 유채'],['규격','162.2 × 130.3cm']],'관련자료':['보도자료_월명의오후.pdf'],'활동유형':'시각','기간·장소':'2026.10.16 · 월명동 일대','주최·주관':'주최 한바다','관람 대상·관람료':[['대상','전체관람가'],['관람료','무료']],'활동 개요':'작가와 함께 골목을 걸으며 풍경을 그리는 드로잉 산책입니다.'};
-const TPL_SEL=[{7:['.pf-major'],8:['.pf-main .tags'],9:['dt:활동지역'],13:['dt:장애예술인'],14:['#tb0 > section:first-child'],16:['.pf-hist','.pf-sel'],10:['dt:설립일']},
+const TPL_V={'로고':'로고','회원 유형':'개인','예명 및 활동명':'활동명 · 바다','운영시간':'운영시간 · 평일 10:00 ~ 18:00','홈페이지·SNS·기타 링크':['홈페이지 · www.hanbada.kr','SNS · instagram.com/bada'],'대표 프로그램':['가족 예술놀이 「바닷길 아틀리에」'],'작품·활동':['월명의 오후','월명동 드로잉 산책'],'이름':'한바다','작품명':'월명의 오후','활동명':'월명동 드로잉 산책','주요 활동 3건':['2026 개인전 〈월명의 오후〉','2025 군산 원도심 아트프로젝트 참여','2024 전북 청년작가 선정전'],'한 줄 소개':'바다와 원도심의 빛을 기록하는 회화 작가','활동분야·세부장르':['시각','회화'],'분야·세부장르':['시각','회화'],'해시태그':['#시각','#바다','#원도심'],'활동지역(읍면동)':'활동지역 · 월명동','설립일(예술단체)':'설립일 · 2011.03','장애예술인 여부':'장애예술인 · 해당 (공개 동의)','상세 소개':'군산 원도심과 바다의 풍경을 오래 바라보며 그 안의 시간과 빛을 화면에 옮기고 있습니다.','활동이력':[['2026','개인전 〈월명의 오후〉'],['2024','전북미술대전 특선']],'제작 연도':'2026','작품 개요':'원도심 골목에 내려앉은 오후의 빛을 담은 연작입니다.','기법·규격·소재':[['기법','캔버스에 유채'],['규격','162.2 × 130.3cm']],'관련자료':['보도자료_월명의오후.pdf'],'활동유형':'시각','기간·장소':'2026.10.16 · 월명동 일대','주최·주관':'주최 한바다','관람 대상·관람료':[['대상','전체관람가'],['관람료','무료']],'활동 개요':'작가와 함께 골목을 걸으며 풍경을 그리는 드로잉 산책입니다.'};
+const TPL_SEL=[{1:['.pf-logo'],3:['.pf-nm .b-dark'],4:['.pf-nm .badge.b-info','dt:세부장르'],5:['.pf-nick'],7:['.pf-major'],8:['.pf-main .tags'],9:['dt:활동지역'],11:['dt:운영시간'],12:['dt:홈페이지','dt:SNS'],13:['dt:장애예술인'],14:['#tb0 > section:first-child'],15:['.pf-prog'],16:['.pf-hist','.pf-sel'],10:['dt:설립일']},
  {3:['dt:연도'],4:['.wd-info .pf-line'],5:['.wd-info .tags'],6:['#wd0'],7:['dt:규격·소재'],8:['#wd4','.wd-tabs [role=tab]:nth-child(5)']},
  {4:['.wd-info .pf-line'],5:['.wd-info .tags'],6:['.wd-artist'],7:['dt:관람대상','dt:관람료'],8:['#wd0']}];
 function tplBig(){const t=S.tplT||0;const off=[...document.querySelectorAll('.tpl-g .switch[data-tk]')].filter(x=>!x.classList.contains('on')).map(x=>+x.dataset.tk);
@@ -9304,6 +9318,10 @@ function tplBig(){const t=S.tplT||0;const off=[...document.querySelectorAll('.tp
  document.body.appendChild(o);o.querySelector('.tplbig-h .btn').focus()}
 const tplOn=(t,i)=>!(S.tplOff||{})[t+'|'+i];
 function tplPart(t,[n,f],i){const v=TPL_V[n];const a=`data-tk="${i}" ${tplOn(t,i)?'':'hidden'}`;
+ if(t===0){if(n==='로고')return `<div class="tplv-logo" ${a}>${PH(0,'로고')}</div>`;
+  if(n==='회원 유형')return `<div class="tplv-tags" ${a}>${badge('개인 예술인','b-dark')}</div>`;
+  if(n==='활동분야·세부장르')return `<div class="tplv-tags" ${a}><span class="badge b-info">${v.join(' · ')}</span></div>`;
+  if(f==='목록')return `<div ${a}><b class="tplv-lh">${n.replace(' 3건','')}</b><ul class="tplv-list">${L(v,x=>`<li>${Array.isArray(x)?x.join(' '):x}</li>`)}</ul></div>`}
  if(f==='이미지')return `<div class="tplv-img" ${a}>${PH(t===0?1:2,n)}</div>`;
  if(f==='제목')return `<h3 class="tplv-t" ${a}>${v}</h3>`;
  if(f==='태그')return `<div class="tplv-tags" ${a}>${L(v,x=>`<span class="tag">${x}</span>`)}</div>`;
@@ -9314,7 +9332,7 @@ function tplPart(t,[n,f],i){const v=TPL_V[n];const a=`data-tk="${i}" ${tplOn(t,i
  if(f==='본문')return `<p class="tplv-body" ${a}><b>${n}</b>${v}</p>`;
  return `<p class="tplv-p" ${a}>${v}</p>`}
 const TPL_LOW=['활동이력','대표 프로그램','작품·활동'];const tplPreview=t=>{const it=TPL_ITEMS[t];const ix=tplOrd(t).map(i=>[[it[i][0],tplFmtV(t,i)],i]);const isLow=x=>['본문','표'].includes(x[1])||TPL_LOW.includes(x[0]);const top=ix.filter(([x])=>!isLow(x));const low=ix.filter(([x])=>isLow(x));const img=top.find(([x])=>x[1]==='이미지');
- return `<div class="tplv ${t===0?'pf':''}">${img?tplPart(t,img[0],img[1]):''}<div class="tplv-m">${L(top.filter(([x])=>x[1]!=='이미지'&&!['설립일(예술단체)','운영시간','홈페이지·SNS·기타 링크','회원 유형','예명 및 활동명'].includes(x[0])),([x,i])=>tplPart(t,x,i))}</div><div class="tplv-low">${L(low,([x,i])=>tplPart(t,x,i))}</div></div>`};
+ return `<div class="tplv ${t===0?'pf':''}">${img?tplPart(t,img[0],img[1]):''}<div class="tplv-m">${L(top.filter(([x,i])=>!(img&&i===img[1])&&(t===0||x[1]!=='이미지')),([x,i])=>tplPart(t,x,i))}</div><div class="tplv-low">${L(low,([x,i])=>tplPart(t,x,i))}</div>${t===0?'<p class="tiny muted tplv-note">예술단체 · 기관에만 있는 항목(로고 · 설립일 · 운영시간 · 대표 프로그램)도 함께 보여 줍니다. 상세 화면은 회원 유형에 해당하는 항목만 보입니다.</p>':''}</div>`};
 const tplOrd=t=>{const o=(S.tplOrd||{})[t];return o&&o.length===TPL_ITEMS[t].length?o:TPL_ITEMS[t].map((_,i)=>i)};
 function tplPvSync(){const pv=document.getElementById('tplv');if(!pv)return;pv.innerHTML=tplPreview(S.tplT||0);document.querySelectorAll('.tpl-g .switch[data-tk]').forEach(sw=>pv.querySelectorAll('[data-tk="'+sw.dataset.tk+'"]').forEach(x=>x.hidden=!sw.classList.contains('on')))}
 function tplCommit(tb,quiet){const t=S.tplT||0;const nw=[...tb.querySelectorAll('.tpl-h')].map(h=>+h.dataset.tk);if(nw.join()===tplOrd(t).join())return;S.tplOrd=S.tplOrd||{};S.tplOrd[t]=nw;tb.querySelectorAll('.tpl-no').forEach((n,i)=>n.textContent=i+1);tplPvSync();if(!quiet)toast('항목 순서를 바꿨습니다 · 오른쪽 미리보기에 바로 반영했습니다 · 변경 이력에 기록됩니다')}
