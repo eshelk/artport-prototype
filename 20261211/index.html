@@ -7486,6 +7486,10 @@ html:is([data-page="A3-03"],[data-page="A3-04"]) .pf-all .link{text-decoration: 
 @media (min-width:1200px){html:not([data-page^="B-"]) .pager{gap:var(--c-pager-gap);min-height:48px;align-items:center}html:not([data-page^="B-"]) .pager>*{width:var(--c-pager-size);min-width:var(--c-pager-size);height:var(--c-pager-size);min-height:var(--c-pager-size);padding:0;justify-content:center}}
 html:root{--c-header-active-bar:4px;--c-header-menu-weight:700;--c-pager-size:40px;--c-pager-gap:18px;--c-pager-size-admin:34px;--c-pager-gap-admin:7px}
 html[data-page="M-01"] .ms-empty.ms-init>.btn{display:none}
+@media (min-width:1101px){html[data-page="A1-01"] #app .flow5.flow5::before{left:10%;right:10%}}
+@media print, (min-width:1101px){.selbar.sp-sel .sp-reset{height:34px;min-height:34px;padding:0 12px;gap:4px;border-radius:6px;margin-left:8px;font-size:16px;line-height:22px}
+.selbar.sp-sel .sp-reset:disabled{opacity:1;cursor:default}}
+@media print, (min-width:1101px){.selbar.sp-sel .sp-reset{width:118px;justify-content:center;letter-spacing:-0.02em;white-space:nowrap}}
 .pt-date{font-size:12px;color:#C9D2E3;padding:8px 10px;margin:-4px 0 10px;border-radius:8px;background:rgba(255,255,255,.08)}.pt-date b{color:#fff}.pt-date a{color:#9FD3FF;text-decoration:underline}.pt-ver{margin-left:6px;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.14);font-size:11px;white-space:nowrap}
 </style>
 </head>
@@ -8045,7 +8049,7 @@ PAGES['A2-01']=()=>{
   <div class="legend cal-lg" role="list" aria-label="분야 색 범례">${L([['문학','--c-lit'],['시각','--c-exhi'],['공연','--c-perf'],['다원예술','--c-multi'],['문화예술교육','--c-edu'],['기타','--c-etc'],['◆ 재단·기관 일정','--c-org']],([t,c])=>`<span role="listitem"><i style="background:var(${c})"></i>${t}</span>`)}</div><div class="cal-wrap"><div>
    <div class="cal"><div class="cal-h"><button class="icon-btn" aria-label="이전 달" onclick="S.calM=Math.max(-1,(S.calM||0)-1);render()" ${(S.calM||0)<=-1?'disabled style="opacity:.3"':''}>${I('l')}</button><h2>${y}. ${String(m+1).padStart(2,'0')}</h2><button class="icon-btn" aria-label="다음 달" onclick="S.calM=Math.min(1,(S.calM||0)+1);render()" ${(S.calM||0)>=1?'disabled style="opacity:.3"':''}>${I('r')}</button></div>
    <div class="cal-g">${L(['일','월','화','수','목','금','토'],(d,i)=>`<div class="dw ${i===0?'sun':i===6?'sat':''}">${d}</div>`)}
-   ${L(days,d=>{const k=ds(d);const e=eventsOn(k);const out=d.getMonth()!==m;const today=k==='2026-10-07';return `<div class="d ${out?'out':''} ${today?'today':''} ${e.length>calMax()?'click':''}" ${e.length>calMax()?`onclick="if(!event.target.closest('a'))go('A2-02?d=${k}')"`:''}><span class="dn">${d.getDate()}</span>${out?'':L(e.slice(0,calMax()),x=>`<a class="ev ${evc(x)}" ${evLink(x)} title="${esc(x.title)}">${evOrg(x)?'◆ ':''}${x.title}</a>`)}${!out&&e.length>calMax()?`<a class="more" href="#/A2-02?d=${k}">+${e.length-calMax()}<span class="more-t">개 더보기</span></a>`:''}</div>`})}
+   ${L(days,d=>{const k=ds(d);const e=eventsOn(k);const out=d.getMonth()!==m;const today=k==='2026-10-07';return `<div class="d ${out?'out':''} ${today?'today':''} ${!out?'click':''}" ${!out?`onclick="if(!event.target.closest('a'))go('A2-02?d=${k}')"`:''}><span class="dn">${d.getDate()}</span>${out?'':L(e.slice(0,calMax()),x=>`<a class="ev ${evc(x)}" ${evLink(x)} title="${esc(x.title)}">${evOrg(x)?'◆ ':''}${x.title}</a>`)}${!out&&e.length>calMax()?`<a class="more" href="#/A2-02?d=${k}">+${e.length-calMax()}<span class="more-t">개 더보기</span></a>`:''}</div>`})}
    </div></div>
    <div class="row between mt16 wrapf">${''}${''}</div>
   </div>
