@@ -7490,6 +7490,28 @@ html[data-page="M-01"] .ms-empty.ms-init>.btn{display:none}
 @media print, (min-width:1101px){.selbar.sp-sel .sp-reset{height:34px;min-height:34px;padding:0 12px;gap:4px;border-radius:6px;margin-left:8px;font-size:16px;line-height:22px}
 .selbar.sp-sel .sp-reset:disabled{opacity:1;cursor:default}}
 @media print, (min-width:1101px){.selbar.sp-sel .sp-reset{width:118px;justify-content:center;letter-spacing:-0.02em;white-space:nowrap}}
+html[data-page="M-04"] .m4-card .m4-dsc{display:flex;justify-content:space-between;gap:12px;margin-top:8px}
+@media print, (min-width:1101px){
+html[data-page="M-04"] .m4-card{padding:8px 32px 32px}
+html[data-page="M-04"] .m4-card>h3{height:62px;display:flex;align-items:center;margin:0;font-size:18px;line-height:25px;border-bottom:1px solid #E4E6E7}
+html[data-page="M-04"] .m4-card .f.stack{display:block;padding:0;border:0;margin:24px 0 0}
+html[data-page="M-04"] .m4-card .f.stack+.f.stack{margin-top:28px}
+html[data-page="M-04"] .m4-card .f-l{display:flex;align-items:center;gap:4px;margin:0 0 10px;font-size:16px;line-height:22px;width:auto;padding:0}
+html[data-page="M-04"] .m4-card .f-l .opt{margin-left:4px}
+html[data-page="M-04"] .m4-card .m4-fs p{font-size:14px;line-height:20px;margin:0}
+html[data-page="M-04"] .m4-card .m4-fs p+p{margin-top:4px}
+html[data-page="M-04"] .m4-card .m4-fs .m4-fn{margin-top:10px}
+html[data-page="M-04"] .m4-card .m4-fs .row{margin-top:10px;gap:10px!important}
+html[data-page="M-04"] .m4-card .m4-fs .btn{width:112px;height:36px;min-height:36px;padding:0;justify-content:center;font-size:14px;border-radius:10px}
+html[data-page="M-04"] .m4-card .inp{width:100%;height:48px;border-radius:10px}
+html[data-page="M-04"] .m4-card .m4-dsc p{font-size:14px;line-height:20px;margin:0}
+html[data-page="M-04"] .m4-card .m4-add{margin-top:24px}
+}
+@media print, (min-width:1101px){
+html[data-page="M-04"] .m4-card .f-l{height:22px}
+html[data-page="M-04"] .m4-card .m4-fc{line-height:20px}}
+html[data-page="M-04"] .m4-card .m4-dsc p:last-child{flex:none}
+@media print, (min-width:1101px){html[data-page="M-04"] .m4-card .f-l .req{margin:0}}
 .pt-date{font-size:12px;color:#C9D2E3;padding:8px 10px;margin:-4px 0 10px;border-radius:8px;background:rgba(255,255,255,.08)}.pt-date b{color:#fff}.pt-date a{color:#9FD3FF;text-decoration:underline}.pt-ver{margin-left:6px;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.14);font-size:11px;white-space:nowrap}
 </style>
 </head>
@@ -8516,7 +8538,7 @@ PAGES['M-04']=()=>m1Ini(Q.empty,my('M-04',pgh('보완요청·증빙자료')+`<p 
  <div class="pg-h mt48" id="evi"><h2 class="h3">증빙자료</h2></div>
  ${Q.empty?'':callout('<b>추가 증빙자료를 제출해 주세요.</b> 상세 사유를 확인하고 해당 자료를 제출해 주세요.','warn')}
  <div class="${Q.empty?'':'mt16 '}m1-evi"></div><p class="small mb8"><b>제출한 증빙자료</b></p>${tbl(['파일명','크기','설명','제출일'],[tr(['2026_개인전_리플릿.pdf','2.4MB','2026년 개인전 리플릿','2026.09.25']),tr(['2025_단체전_참여확인서.jpg','860KB','—','2026.09.25']),tr(['보완_증빙.pdf','1.1MB','전시 연도 확인 자료','2026.09.28'])])}
- <p class="tiny muted mt8">제출한 증빙자료는 공개되지 않으며 심사에만 사용됩니다. 정보 갱신 때에는 최근 2년 이내 활동을 확인할 수 있는 자료를 제출해 주세요.</p><div class="formcard mt24 m4-add"><h3>증빙자료 추가 제출</h3>${F('증빙 파일',`<div class="m4-fs"><p class="tiny muted">이미지 · PDF · 한글 · 워드 · 엑셀 · 파워포인트 등 / 개당 10MB · 최대 20개 · 한 번에 50MB</p><p class="tiny muted">압축 파일(ZIP)은 올릴 수 없습니다</p><p class="tiny muted mt8 m4-fn">선택한 파일이 없습니다</p><div class="row mt8" style="gap:12px"><label class="btn btn-line btn-sm">${I('plus')} 파일 선택<input type="file" multiple hidden onchange="m4Files(this)"></label><span class="tiny muted m4-fc">0/20</span></div></div>`,{cls:'stack',req:1})}${F('설명',`<input class="inp" maxlength="200" placeholder="어떤 자료인지 짧게 적어 주세요(예: 2026년 개인전 리플릿)" aria-label="설명"><p class="tiny muted mt4" style="text-align:right">0/200</p>`,{cls:'stack',opt:1})}<div class="row" style="justify-content:flex-end"><button class="btn btn-pri" onclick="toast('증빙자료를 제출했습니다 · 심사에만 사용됩니다')">${I('up')} 증빙자료 추가 제출</button></div></div>
+ <p class="tiny muted mt8">제출한 증빙자료는 공개되지 않으며 심사에만 사용됩니다. 정보 갱신 때에는 최근 2년 이내 활동을 확인할 수 있는 자료를 제출해 주세요.</p><div class="formcard mt24 m4-card"><h3>증빙자료 추가 제출</h3>${F('증빙 파일',`<div class="m4-fs"><p class="tiny muted">이미지 · PDF · 한글 · 워드 · 엑셀 · 파워포인트 등 / 개당 10MB · 최대 20개 · 한 번에 50MB</p><p class="tiny muted">압축 파일(ZIP)은 올릴 수 없습니다</p><p class="tiny muted mt8 m4-fn">선택한 파일이 없습니다</p><div class="row mt8" style="gap:12px"><label class="btn btn-line btn-sm">${I('plus')} 파일 선택<input type="file" multiple hidden onchange="m4Files(this)"></label><span class="tiny muted m4-fc">0/20</span></div></div>`,{cls:'stack',req:1})}${F('설명',`<input class="inp" maxlength="200" aria-label="설명" aria-describedby="m4-dh"><div class="m4-dsc"><p class="tiny muted" id="m4-dh">어떤 자료인지 짧게 적어 주세요(예: 2026년 개인전 리플릿)</p><p class="tiny muted">0/200</p></div>`,{cls:'stack',opt:1})}<div class="row m4-add" style="justify-content:flex-end"><button class="btn btn-pri" onclick="toast('증빙자료를 제출했습니다 · 심사에만 사용됩니다')">${I('up')} 증빙자료 추가 제출</button></div></div>
  ${''}`),{only:'M-04'});
 PAGES['M-05']=()=>Q.empty?m1Ini(1,my('M-05',pgh('포트폴리오 관리')+'<div class="fempty es m1-es" role="status"><h3>등록한 포트폴리오가 없습니다.</h3><p>포트폴리오를 등록하고 관리자 승인을 받으면 예술창고에 공개됩니다. 활동 분야가 다르면 포트폴리오를 여러 개 만들 수 있습니다.</p><a class="btn btn-pri" href="#/A1-03">포트폴리오 등록하기</a></div>'+'')):my('M-05',pgh('포트폴리오 관리')+`<div class="pf-count"><p style="margin:0">내 포트폴리오 <b>${MYPF.length}</b>개 <span class="muted small">· 공개 중 ${MYPF.filter(x=>x.st==='등록완료').length} · 심사대기·심사중 ${MYPF.filter(x=>x.st!=='등록완료').length}</span></p><a class="btn btn-pri btn-sm m05-new" href="#/A1-03">${I('plus')} 새 포트폴리오 등록</a></div>
  <div class="m05-t">${tbl(['구분','분야','장르','작품·활동 연결','공개 상태','심사 상태','수정일시',''],MYPF.map((x,i)=>tr([`<b>포트폴리오 ${i+1}</b>`,x.field,x.genre,`${pfWorks(x).length}건`,x.st==='등록완료'?badge(S.pfPriv?'비공개':'공개중','b-ok'):badge('공개전',''),sbadge(i===0?'심사대기':x.st),['2026.10.06 11:02','2026.10.08 09:40','2026.10.15 16:05'][i]||'2026.10.15 16:05',i===0?'<span class="tiny muted">아래에서 관리</span>':`<a class="btn btn-line btn-xs" href="#/M-03">확인하기</a>`])))}</div><p class="small muted mt8 m05-rh">추가 등록·수정본의 심사 이력(승인 차수 · 보완/반려 사유)은 <a class="link" href="#/M-03">[등록 현황]</a>에서 확인할 수 있습니다.</p>
